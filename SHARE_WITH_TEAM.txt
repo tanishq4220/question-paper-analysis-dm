@@ -1,0 +1,65 @@
+================================================================================
+DISCRETE MATHEMATICS COURSE PROJECT - COMPLETE TEAM SHARING GUIDE (UNITS 1 TO 6)
+Project: Question Paper Analysis System Using Discrete Mathematical Concepts
+================================================================================
+
+--------------------------------------------------------------------------------
+METHOD 1: INSTANT LOCAL WI-FI / HOTSPOT LINK (FOR LAPTOPS & PHONES)
+--------------------------------------------------------------------------------
+If you and your friends/teammates are connected to the SAME Wi-Fi or Mobile Hotspot:
+
+1. Double-click `start_project.bat` on your laptop to start both servers.
+2. Send this link to your friends:
+   👉 http://10.182.93.81:3000
+
+They can open this URL directly in Chrome/Safari/Edge on their laptop or mobile phone!
+They can interact with all 6 units:
+- Unit 1: Set Theory & Venn Diagrams (PIE, Power sets)
+- Unit 2: Relations & Zero-One Matrix (Warshall's algorithm, Pigeonhole)
+- Unit 3: Counting Principles & Exam Paper Simulator
+- Unit 4: Modular Arithmetic (Euclid GCD, Extended Euclid Bezout, FLT, CRT)
+- Unit 5: Graph Theory (Adjacency Matrix, Handshaking Lemma, Dijkstra, Planar)
+- Unit 6: Trees & Transport Networks (BST, Huffman Coding, Kruskal MST, Max-Flow Min-Cut)
+
+Direct PDF Download Link for Teammates:
+👉 http://10.182.93.81:8000/api/reports/download-pdf
+
+--------------------------------------------------------------------------------
+METHOD 2: PUBLIC CLOUDFLARE LIVE HTTPS LINK (SHARING ACROSS THE INTERNET)
+--------------------------------------------------------------------------------
+To give your friends a high-speed, stable public HTTPS link that works ANYWHERE in the world:
+
+Your active Cloudflare Live URL:
+👉 https://corpus-benchmark-finances-olympus.trycloudflare.com
+
+Direct PDF Download Link via Cloudflare:
+👉 https://corpus-benchmark-finances-olympus.trycloudflare.com/api/reports/download-pdf
+
+Send this link to your friends or professor to open directly on their laptop or mobile phone!
+
+--------------------------------------------------------------------------------
+METHOD 3: PERMANENT LIVE DEPLOYMENT ON VERCEL
+--------------------------------------------------------------------------------
+To host the Next.js frontend permanently on Vercel:
+
+1. Push this project to your GitHub account:
+   git init
+   git add .
+   git commit -m "Discrete Mathematics Course Project Units 1-6"
+   git branch -M main
+   git remote add origin https://github.com/<YOUR-USERNAME>/<YOUR-REPO-NAME>.git
+   git push -u origin main
+
+2. Go to https://vercel.com, sign in with GitHub, and click "Add New Project".
+3. Select your repository.
+4. Set Root Directory to: `frontend`
+5. Click "Deploy".
+6. Your live website URL will be:
+   👉 https://your-project-name.vercel.app
+
+--------------------------------------------------------------------------------
+PROJECT VIVA PDF REPORT LOCATION:
+--------------------------------------------------------------------------------
+The formal, professor-ready Discrete Mathematics viva report has been generated:
+📁 d:\DM cp\Discrete_Mathematics_Course_Project_Viva_Report.pdf
+================================================================================
