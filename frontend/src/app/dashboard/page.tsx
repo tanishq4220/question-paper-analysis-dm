@@ -45,18 +45,20 @@ export default function DashboardPage() {
   const [pieData, setPieData] = useState<any>(null);
   const [trends, setTrends] = useState<any>(null);
   const [repetitions, setRepetitions] = useState<any>(null);
+  const [papers, setPapers] = useState<any[]>([]);
   const [loading, setLoading] = useState(true);
 
   const loadData = async () => {
     try {
       setLoading(true);
-      const [sumRes, unitRes, topicRes, pieRes, trendRes, repRes] = await Promise.all([
+      const [sumRes, unitRes, topicRes, pieRes, trendRes, repRes, papersRes] = await Promise.all([
         api.getSummary(),
         api.getUnits(),
         api.getTopics(),
         api.getPie("Sets", "Propositional Logic"),
         api.getTrends(),
-        api.getRepetitions()
+        api.getRepetitions(),
+        api.getPapers()
       ]);
 
       setSummary(sumRes);
@@ -65,6 +67,7 @@ export default function DashboardPage() {
       setPieData(pieRes);
       setTrends(trendRes);
       setRepetitions(repRes);
+      setPapers(papersRes || []);
     } catch (e) {
       console.error("Dashboard fetch error:", e);
     } finally {
@@ -130,6 +133,57 @@ export default function DashboardPage() {
               mathSymbol="R_dup"
               variant="amber"
             />
+          </div>
+
+          {/* Previous Examination Papers Archive Banner */}
+          <div className="bg-white border border-slate-200 rounded-xl p-5 shadow-xs">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-slate-100 mb-4">
+              <div>
+                <h3 className="text-xs font-bold uppercase tracking-wider text-slate-800 flex items-center gap-2">
+                  <FileText className="w-4 h-4 text-blue-600" />
+                  <span>Previous Examination Papers Archive (2022 – 2026)</span>
+                </h3>
+                <p className="text-xs text-slate-500 mt-0.5">
+                  5 University End-Semester Examination papers ingested and partitioned into discrete questions
+                </p>
+              </div>
+              <Link
+                href="/upload"
+                className="px-3 py-1.5 bg-blue-600 hover:bg-blue-700 text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 transition-colors self-start sm:self-auto"
+              >
+                <span>Upload New Paper</span>
+                <ArrowUpRight className="w-3.5 h-3.5" />
+              </Link>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+              {papers.map((p) => (
+                <Link
+                  key={p.id}
+                  href={`/questions?year=${p.year}`}
+                  className="p-3.5 rounded-xl border border-slate-200 hover:border-blue-400 hover:shadow-xs bg-slate-50/50 hover:bg-white transition-all group"
+                >
+                  <div className="flex items-center justify-between mb-2">
+                    <span className="px-2 py-0.5 bg-blue-100 text-blue-800 rounded font-mono font-bold text-xs">
+                      {p.year}
+                    </span>
+                    <span className="text-[10px] font-mono text-slate-400">
+                      {p.total_marks} Marks
+                    </span>
+                  </div>
+                  <h4 className="text-xs font-bold text-slate-800 group-hover:text-blue-600 transition-colors line-clamp-1">
+                    {p.exam_type}
+                  </h4>
+                  <p className="text-[11px] text-slate-500 mt-0.5 font-mono truncate">
+                    {p.file_name}
+                  </p>
+                  <div className="mt-3 pt-2 border-t border-slate-200/60 flex items-center justify-between text-[10px] text-slate-500 font-mono">
+                    <span>{p.question_count || 30} Questions</span>
+                    <span className="text-blue-600 font-medium group-hover:underline">View Set Q_{p.year} →</span>
+                  </div>
+                </Link>
+              ))}
+            </div>
           </div>
 
           {/* Section E: DM INSIGHT PANEL (CRITICAL HIGHLIGHT FOR VIVA) */}

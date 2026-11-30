@@ -16,7 +16,8 @@ import {
   Tag, 
   CheckCircle,
   HelpCircle,
-  Clock
+  Clock,
+  FileText
 } from "lucide-react";
 
 export default function QuestionsPage() {
@@ -107,6 +108,40 @@ export default function QuestionsPage() {
               </form>
             </div>
 
+            {/* Quick Previous Papers Filter */}
+            <div className="flex items-center gap-2 overflow-x-auto pb-1 text-xs pt-1 border-t border-slate-100">
+              <span className="text-[10px] font-bold text-slate-500 uppercase tracking-wider shrink-0 flex items-center gap-1">
+                <Layers className="w-3.5 h-3.5 text-blue-600" />
+                Previous Papers:
+              </span>
+              <button
+                type="button"
+                onClick={() => setSelectedYear("")}
+                className={`px-2.5 py-1 rounded-md text-xs transition-colors shrink-0 ${
+                  !selectedYear
+                    ? "bg-slate-900 text-white font-bold"
+                    : "bg-slate-100 text-slate-600 hover:bg-slate-200"
+                }`}
+              >
+                All Papers
+              </button>
+              {["2026", "2025", "2024", "2023", "2022"].map((yr) => (
+                <button
+                  type="button"
+                  key={yr}
+                  onClick={() => setSelectedYear(selectedYear === yr ? "" : yr)}
+                  className={`px-2.5 py-1 rounded-md text-xs transition-colors shrink-0 flex items-center gap-1 ${
+                    selectedYear === yr
+                      ? "bg-blue-600 text-white font-bold"
+                      : "bg-slate-100 text-slate-600 hover:bg-slate-200"
+                  }`}
+                >
+                  <FileText className="w-3 h-3" />
+                  <span>{yr} EndSem</span>
+                </button>
+              ))}
+            </div>
+
             {/* Filter Controls */}
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-3 border-t border-slate-100 text-xs">
               <div>
@@ -139,7 +174,10 @@ export default function QuestionsPage() {
                   <option value="">All Units</option>
                   <option value="1">Unit 1: Set Theory &amp; Logic</option>
                   <option value="2">Unit 2: Relations &amp; Functions</option>
-                  <option value="3">Unit 3: Counting &amp; Combinatorics</option>
+                  <option value="3">Unit 3: Counting Principles</option>
+                  <option value="4">Unit 4: Modular Arithmetic</option>
+                  <option value="5">Unit 5: Graph Theory</option>
+                  <option value="6">Unit 6: Trees</option>
                 </select>
               </div>
 
@@ -195,6 +233,9 @@ export default function QuestionsPage() {
                   1: "bg-blue-50 text-blue-700 border-blue-200",
                   2: "bg-emerald-50 text-emerald-700 border-emerald-200",
                   3: "bg-pink-50 text-pink-700 border-pink-200",
+                  4: "bg-amber-50 text-amber-700 border-amber-200",
+                  5: "bg-indigo-50 text-indigo-700 border-indigo-200",
+                  6: "bg-purple-50 text-purple-700 border-purple-200",
                 };
 
                 return (

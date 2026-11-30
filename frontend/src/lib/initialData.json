@@ -1,0 +1,5570 @@
+{
+  "papers": [
+    {
+      "id": "paper-2022",
+      "year": 2022,
+      "semester": "Semester 3",
+      "exam_type": "End Semester Examination",
+      "subject": "Discrete Mathematics",
+      "total_marks": 100,
+      "file_name": "DM_EndSem_2022.pdf",
+      "created_at": "2026-11-30 05:40:56.517352"
+    },
+    {
+      "id": "paper-2023",
+      "year": 2023,
+      "semester": "Semester 3",
+      "exam_type": "End Semester Examination",
+      "subject": "Discrete Mathematics",
+      "total_marks": 100,
+      "file_name": "DM_EndSem_2023.pdf",
+      "created_at": "2026-11-30 05:40:56.517359"
+    },
+    {
+      "id": "paper-2024",
+      "year": 2024,
+      "semester": "Semester 3",
+      "exam_type": "End Semester Examination",
+      "subject": "Discrete Mathematics",
+      "total_marks": 100,
+      "file_name": "DM_EndSem_2024.pdf",
+      "created_at": "2026-11-30 05:40:56.517361"
+    },
+    {
+      "id": "paper-2025",
+      "year": 2025,
+      "semester": "Semester 3",
+      "exam_type": "End Semester Examination",
+      "subject": "Discrete Mathematics",
+      "total_marks": 100,
+      "file_name": "DM_EndSem_2025.pdf",
+      "created_at": "2026-11-30 05:40:56.517362"
+    },
+    {
+      "id": "paper-2026",
+      "year": 2026,
+      "semester": "Semester 3",
+      "exam_type": "End Semester Examination",
+      "subject": "Discrete Mathematics",
+      "total_marks": 100,
+      "file_name": "DM_EndSem_2026.pdf",
+      "created_at": "2026-11-30 05:40:56.517363"
+    }
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "topic_name": "Sets",
+      "unit": 1
+    },
+    {
+      "id": 2,
+      "topic_name": "Set Operations",
+      "unit": 1
+    },
+    {
+      "id": 3,
+      "topic_name": "Cardinality",
+      "unit": 1
+    },
+    {
+      "id": 4,
+      "topic_name": "Inclusion-Exclusion",
+      "unit": 1
+    },
+    {
+      "id": 5,
+      "topic_name": "Power Sets",
+      "unit": 1
+    },
+    {
+      "id": 6,
+      "topic_name": "Propositional Logic",
+      "unit": 1
+    },
+    {
+      "id": 7,
+      "topic_name": "Propositional Equivalence",
+      "unit": 1
+    },
+    {
+      "id": 8,
+      "topic_name": "Mathematical Induction",
+      "unit": 1
+    },
+    {
+      "id": 9,
+      "topic_name": "Strong Induction",
+      "unit": 1
+    },
+    {
+      "id": 10,
+      "topic_name": "Relations",
+      "unit": 2
+    },
+    {
+      "id": 11,
+      "topic_name": "Relation Representation",
+      "unit": 2
+    },
+    {
+      "id": 12,
+      "topic_name": "Equivalence Relations",
+      "unit": 2
+    },
+    {
+      "id": 13,
+      "topic_name": "Closures",
+      "unit": 2
+    },
+    {
+      "id": 14,
+      "topic_name": "Warshall Algorithm",
+      "unit": 2
+    },
+    {
+      "id": 15,
+      "topic_name": "Partial Ordering",
+      "unit": 2
+    },
+    {
+      "id": 16,
+      "topic_name": "Hasse Diagrams",
+      "unit": 2
+    },
+    {
+      "id": 17,
+      "topic_name": "Lattices",
+      "unit": 2
+    },
+    {
+      "id": 18,
+      "topic_name": "Functions",
+      "unit": 2
+    },
+    {
+      "id": 19,
+      "topic_name": "Injective Functions",
+      "unit": 2
+    },
+    {
+      "id": 20,
+      "topic_name": "Surjective Functions",
+      "unit": 2
+    },
+    {
+      "id": 21,
+      "topic_name": "Bijective Functions",
+      "unit": 2
+    },
+    {
+      "id": 22,
+      "topic_name": "Composition",
+      "unit": 2
+    },
+    {
+      "id": 23,
+      "topic_name": "Pigeonhole Principle",
+      "unit": 2
+    },
+    {
+      "id": 24,
+      "topic_name": "Basic Counting",
+      "unit": 3
+    },
+    {
+      "id": 25,
+      "topic_name": "Sum Rule",
+      "unit": 3
+    },
+    {
+      "id": 26,
+      "topic_name": "Product Rule",
+      "unit": 3
+    },
+    {
+      "id": 27,
+      "topic_name": "Permutations",
+      "unit": 3
+    },
+    {
+      "id": 28,
+      "topic_name": "Combinations",
+      "unit": 3
+    },
+    {
+      "id": 29,
+      "topic_name": "Binomial Coefficients",
+      "unit": 3
+    },
+    {
+      "id": 30,
+      "topic_name": "Generalized Permutations",
+      "unit": 3
+    },
+    {
+      "id": 31,
+      "topic_name": "Generalized Combinations",
+      "unit": 3
+    },
+    {
+      "id": 32,
+      "topic_name": "Division Algorithm",
+      "unit": 4
+    },
+    {
+      "id": 33,
+      "topic_name": "Primes and Factorization",
+      "unit": 4
+    },
+    {
+      "id": 34,
+      "topic_name": "Euclid Algorithm",
+      "unit": 4
+    },
+    {
+      "id": 35,
+      "topic_name": "Extended Euclid Algorithm",
+      "unit": 4
+    },
+    {
+      "id": 36,
+      "topic_name": "Modular Inverse",
+      "unit": 4
+    },
+    {
+      "id": 37,
+      "topic_name": "Congruences",
+      "unit": 4
+    },
+    {
+      "id": 38,
+      "topic_name": "Fermat Little Theorem",
+      "unit": 4
+    },
+    {
+      "id": 39,
+      "topic_name": "Euler Phi Function",
+      "unit": 4
+    },
+    {
+      "id": 40,
+      "topic_name": "Chinese Remainder Theorem",
+      "unit": 4
+    },
+    {
+      "id": 41,
+      "topic_name": "Graph Representation",
+      "unit": 5
+    },
+    {
+      "id": 42,
+      "topic_name": "Degree and Handshaking",
+      "unit": 5
+    },
+    {
+      "id": 43,
+      "topic_name": "Paths and Cycles",
+      "unit": 5
+    },
+    {
+      "id": 44,
+      "topic_name": "Euler and Hamiltonian",
+      "unit": 5
+    },
+    {
+      "id": 45,
+      "topic_name": "Dijkstra Algorithm",
+      "unit": 5
+    },
+    {
+      "id": 46,
+      "topic_name": "Planar Graphs",
+      "unit": 5
+    },
+    {
+      "id": 47,
+      "topic_name": "Graph Colouring",
+      "unit": 5
+    },
+    {
+      "id": 48,
+      "topic_name": "Bipartite Graphs",
+      "unit": 5
+    },
+    {
+      "id": 49,
+      "topic_name": "Tree Properties",
+      "unit": 6
+    },
+    {
+      "id": 50,
+      "topic_name": "Binary Search Tree",
+      "unit": 6
+    },
+    {
+      "id": 51,
+      "topic_name": "Tree Traversals",
+      "unit": 6
+    },
+    {
+      "id": 52,
+      "topic_name": "Decision Trees",
+      "unit": 6
+    },
+    {
+      "id": 53,
+      "topic_name": "Huffman Coding",
+      "unit": 6
+    },
+    {
+      "id": 54,
+      "topic_name": "Spanning Trees",
+      "unit": 6
+    },
+    {
+      "id": 55,
+      "topic_name": "Minimum Spanning Tree",
+      "unit": 6
+    },
+    {
+      "id": 56,
+      "topic_name": "Max Flow Min Cut",
+      "unit": 6
+    }
+  ],
+  "analysis_runs": [
+    {
+      "id": 1,
+      "paper_count": 5,
+      "question_count": 150,
+      "created_at": "2026-11-29 10:41:33.186729"
+    },
+    {
+      "id": 2,
+      "paper_count": 5,
+      "question_count": 150,
+      "created_at": "2026-11-30 05:40:56.852934"
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q-2022-01",
+      "paper_id": "paper-2022",
+      "question_number": "Q1",
+      "question_text": "Define a Set and explain Roster form, Set Builder notation, and Countable and Uncountable sets with examples.",
+      "marks": 5,
+      "unit": 1,
+      "primary_topic": "Sets",
+      "subtopics": "Sets, Cardinality",
+      "difficulty": "Easy",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582595"
+    },
+    {
+      "id": "Q-2022-02",
+      "paper_id": "paper-2022",
+      "question_number": "Q2",
+      "question_text": "Let A = {1, 2, 3, 4} and B = {3, 4, 5, 6}. Find A \u222a B, A \u2229 B, A \u2212 B, and the symmetric difference A \u25b3 B.",
+      "marks": 5,
+      "unit": 1,
+      "primary_topic": "Set Operations",
+      "subtopics": "Set Operations, Sets",
+      "difficulty": "Easy",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582598"
+    },
+    {
+      "id": "Q-2022-03",
+      "paper_id": "paper-2022",
+      "question_number": "Q3",
+      "question_text": "Define the Power Set P(S) of a set S. If S = {a, b, c}, find P(S) and verify that |P(S)| = 2^|S|.",
+      "marks": 5,
+      "unit": 1,
+      "primary_topic": "Power Sets",
+      "subtopics": "Power Sets, Cardinality",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582599"
+    },
+    {
+      "id": "Q-2022-04",
+      "paper_id": "paper-2022",
+      "question_number": "Q4",
+      "question_text": "State and prove the Principle of Inclusion and Exclusion for two finite sets A and B with Venn diagram representation.",
+      "marks": 6,
+      "unit": 1,
+      "primary_topic": "Inclusion-Exclusion",
+      "subtopics": "Inclusion-Exclusion, Sets, Cardinality",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582600"
+    },
+    {
+      "id": "Q-2022-05",
+      "paper_id": "paper-2022",
+      "question_number": "Q5",
+      "question_text": "Using Mathematical Induction, prove that 1 + 2 + 3 + ... + n = n(n + 1) / 2 for every positive integer n.",
+      "marks": 7,
+      "unit": 1,
+      "primary_topic": "Mathematical Induction",
+      "subtopics": "Mathematical Induction, Propositional Logic",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582601"
+    },
+    {
+      "id": "Q-2022-06",
+      "paper_id": "paper-2022",
+      "question_number": "Q6",
+      "question_text": "Explain the representation of a binary relation using a Zero-One Matrix and a Directed Graph (Digraph).",
+      "marks": 6,
+      "unit": 2,
+      "primary_topic": "Relation Representation",
+      "subtopics": "Relation Representation, Relations",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582602"
+    },
+    {
+      "id": "Q-2022-07",
+      "paper_id": "paper-2022",
+      "question_number": "Q7",
+      "question_text": "Explain equivalence relation with suitable example. Prove that congruence modulo m is an equivalence relation.",
+      "marks": 8,
+      "unit": 2,
+      "primary_topic": "Equivalence Relations",
+      "subtopics": "Equivalence Relations, Relations",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582602"
+    },
+    {
+      "id": "Q-2022-08",
+      "paper_id": "paper-2022",
+      "question_number": "Q8",
+      "question_text": "State Warshall's Algorithm. Use Warshall's algorithm to compute the transitive closure matrix W for a 4-vertex relation.",
+      "marks": 8,
+      "unit": 2,
+      "primary_topic": "Warshall Algorithm",
+      "subtopics": "Warshall Algorithm, Closures, Relation Representation",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582603"
+    },
+    {
+      "id": "Q-2022-09",
+      "paper_id": "paper-2022",
+      "question_number": "Q9",
+      "question_text": "Define a Partially Ordered Set (POSET). Draw the Hasse diagram for the divisibility relation on D(24) = {1, 2, 3, 4, 6, 8, 12, 24}.",
+      "marks": 7,
+      "unit": 2,
+      "primary_topic": "Hasse Diagrams",
+      "subtopics": "Hasse Diagrams, Partial Ordering",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582604"
+    },
+    {
+      "id": "Q-2022-10",
+      "paper_id": "paper-2022",
+      "question_number": "Q10",
+      "question_text": "State the Pigeonhole Principle and Generalized Pigeonhole Principle. What is the minimum number of students required to ensure at least 6 receive the same grade in a 5-grade system?",
+      "marks": 6,
+      "unit": 2,
+      "primary_topic": "Pigeonhole Principle",
+      "subtopics": "Pigeonhole Principle, Functions",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582605"
+    },
+    {
+      "id": "Q-2022-11",
+      "paper_id": "paper-2022",
+      "question_number": "Q11",
+      "question_text": "State the Sum Rule and Product Rule of counting. A company has 18 math majors and 325 computer science majors; find the number of ways to pick two representatives.",
+      "marks": 5,
+      "unit": 3,
+      "primary_topic": "Basic Counting",
+      "subtopics": "Basic Counting, Sum Rule, Product Rule",
+      "difficulty": "Easy",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582606"
+    },
+    {
+      "id": "Q-2022-12",
+      "paper_id": "paper-2022",
+      "question_number": "Q12",
+      "question_text": "Define Permutations. Find the number of permutations of the letters in the word 'PHILIPPINES' with indistinguishable objects.",
+      "marks": 6,
+      "unit": 3,
+      "primary_topic": "Permutations",
+      "subtopics": "Permutations, Generalized Permutations",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582607"
+    },
+    {
+      "id": "Q-2022-13",
+      "paper_id": "paper-2022",
+      "question_number": "Q13",
+      "question_text": "Define Combinations. State and prove the identity C(n, r) = C(n, n - r). In how many ways can a committee of 5 students be chosen from a pool of 12 students?",
+      "marks": 6,
+      "unit": 3,
+      "primary_topic": "Combinations",
+      "subtopics": "Combinations, Binomial Coefficients",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582608"
+    },
+    {
+      "id": "Q-2022-14",
+      "paper_id": "paper-2022",
+      "question_number": "Q14",
+      "question_text": "Explain combinations with repetition (stars and bars). In how many ways can 10 identical coins be distributed among 4 children?",
+      "marks": 6,
+      "unit": 3,
+      "primary_topic": "Generalized Combinations",
+      "subtopics": "Generalized Combinations, Basic Counting",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582609"
+    },
+    {
+      "id": "Q-2022-15",
+      "paper_id": "paper-2022",
+      "question_number": "Q15",
+      "question_text": "In an examination paper containing 4 questions in Unit 1, 4 questions in Unit 2, and 4 questions in Unit 3, how many unique papers can be generated if a student must answer 2 from each unit?",
+      "marks": 8,
+      "unit": 3,
+      "primary_topic": "Combinations",
+      "subtopics": "Combinations, Product Rule",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582609"
+    },
+    {
+      "id": "Q-2022-16",
+      "paper_id": "paper-2022",
+      "question_number": "Q16",
+      "question_text": "State the Division Algorithm. Explain the Fundamental Theorem of Arithmetic and express 360 as a product of prime powers.",
+      "marks": 5,
+      "unit": 4,
+      "primary_topic": "Division Algorithm",
+      "subtopics": "Division Algorithm, Primes and Factorization",
+      "difficulty": "Easy",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582610"
+    },
+    {
+      "id": "Q-2022-17",
+      "paper_id": "paper-2022",
+      "question_number": "Q17",
+      "question_text": "Use Euclid's Algorithm to find gcd(252, 198). Express the gcd as a linear combination of 252 and 198 using Extended Euclid Algorithm.",
+      "marks": 7,
+      "unit": 4,
+      "primary_topic": "Euclid Algorithm",
+      "subtopics": "Euclid Algorithm, Extended Euclid Algorithm",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582611"
+    },
+    {
+      "id": "Q-2022-18",
+      "paper_id": "paper-2022",
+      "question_number": "Q18",
+      "question_text": "Find the modular multiplicative inverse of 7 modulo 26 using the Extended Euclidean Algorithm, and solve 7x \u2261 3 (mod 26).",
+      "marks": 7,
+      "unit": 4,
+      "primary_topic": "Modular Inverse",
+      "subtopics": "Modular Inverse, Congruences",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582612"
+    },
+    {
+      "id": "Q-2022-19",
+      "paper_id": "paper-2022",
+      "question_number": "Q19",
+      "question_text": "State Fermat's Little Theorem and Euler's Totient function. Calculate \u03c6(75) and use FLT to find 3^200 mod 13.",
+      "marks": 7,
+      "unit": 4,
+      "primary_topic": "Fermat Little Theorem",
+      "subtopics": "Fermat Little Theorem, Euler Phi Function",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582613"
+    },
+    {
+      "id": "Q-2022-20",
+      "paper_id": "paper-2022",
+      "question_number": "Q20",
+      "question_text": "State the Chinese Remainder Theorem. Solve the system of congruences: x \u2261 2 (mod 3), x \u2261 3 (mod 5), x \u2261 2 (mod 7).",
+      "marks": 8,
+      "unit": 4,
+      "primary_topic": "Chinese Remainder Theorem",
+      "subtopics": "Chinese Remainder Theorem, Congruences",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582614"
+    },
+    {
+      "id": "Q-2022-21",
+      "paper_id": "paper-2022",
+      "question_number": "Q21",
+      "question_text": "Define Adjacency Matrix and Incidence Matrix. State and prove the Handshaking Lemma for an undirected graph with m edges.",
+      "marks": 6,
+      "unit": 5,
+      "primary_topic": "Graph Representation",
+      "subtopics": "Graph Representation, Degree and Handshaking",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582615"
+    },
+    {
+      "id": "Q-2022-22",
+      "paper_id": "paper-2022",
+      "question_number": "Q22",
+      "question_text": "State necessary and sufficient conditions for an undirected graph to have an Euler Circuit and an Euler Path. Differentiate between Euler and Hamiltonian graphs.",
+      "marks": 7,
+      "unit": 5,
+      "primary_topic": "Euler and Hamiltonian",
+      "subtopics": "Euler and Hamiltonian, Paths and Cycles",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582616"
+    },
+    {
+      "id": "Q-2022-23",
+      "paper_id": "paper-2022",
+      "question_number": "Q23",
+      "question_text": "Execute Dijkstra's Algorithm to find the shortest path from vertex A to all other vertices in a given weighted connected graph.",
+      "marks": 8,
+      "unit": 5,
+      "primary_topic": "Dijkstra Algorithm",
+      "subtopics": "Dijkstra Algorithm, Paths and Cycles",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582616"
+    },
+    {
+      "id": "Q-2022-24",
+      "paper_id": "paper-2022",
+      "question_number": "Q24",
+      "question_text": "State Euler's Formula for planar connected graphs (V - E + F = 2). Prove that for any simple planar graph with V \u2265 3, E \u2264 3V - 6.",
+      "marks": 7,
+      "unit": 5,
+      "primary_topic": "Planar Graphs",
+      "subtopics": "Planar Graphs, Graph Representation",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582617"
+    },
+    {
+      "id": "Q-2022-25",
+      "paper_id": "paper-2022",
+      "question_number": "Q25",
+      "question_text": "Define Graph Colouring and Chromatic Number. Prove that a graph is bipartite if and only if it contains no cycles of odd length.",
+      "marks": 7,
+      "unit": 5,
+      "primary_topic": "Graph Colouring",
+      "subtopics": "Graph Colouring, Bipartite Graphs",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582618"
+    },
+    {
+      "id": "Q-2022-26",
+      "paper_id": "paper-2022",
+      "question_number": "Q26",
+      "question_text": "Define a Tree. Prove that an undirected graph with n vertices is a tree if and only if it is connected and has n - 1 edges.",
+      "marks": 6,
+      "unit": 6,
+      "primary_topic": "Tree Properties",
+      "subtopics": "Tree Properties",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582619"
+    },
+    {
+      "id": "Q-2022-27",
+      "paper_id": "paper-2022",
+      "question_number": "Q27",
+      "question_text": "Construct a Binary Search Tree (BST) for the sequence [50, 30, 70, 20, 40, 60, 80] and write down In-order, Pre-order, and Post-order traversals.",
+      "marks": 7,
+      "unit": 6,
+      "primary_topic": "Binary Search Tree",
+      "subtopics": "Binary Search Tree, Tree Traversals",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582620"
+    },
+    {
+      "id": "Q-2022-28",
+      "paper_id": "paper-2022",
+      "question_number": "Q28",
+      "question_text": "Explain prefix codes and Huffman Coding. Given character frequencies {A: 45, B: 13, C: 12, D: 16, E: 9, F: 5}, construct the optimal Huffman tree and codes.",
+      "marks": 8,
+      "unit": 6,
+      "primary_topic": "Huffman Coding",
+      "subtopics": "Huffman Coding, Decision Trees",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582621"
+    },
+    {
+      "id": "Q-2022-29",
+      "paper_id": "paper-2022",
+      "question_number": "Q29",
+      "question_text": "Explain Kruskal's Algorithm using disjoint sets (Union-Find) to find the Minimum Spanning Tree (MST) of a weighted graph.",
+      "marks": 8,
+      "unit": 6,
+      "primary_topic": "Minimum Spanning Tree",
+      "subtopics": "Minimum Spanning Tree, Spanning Trees",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582622"
+    },
+    {
+      "id": "Q-2022-30",
+      "paper_id": "paper-2022",
+      "question_number": "Q30",
+      "question_text": "State and explain the Max-Flow Min-Cut Theorem for transport networks with an example showing source cut capacity and maximum flow.",
+      "marks": 8,
+      "unit": 6,
+      "primary_topic": "Max Flow Min Cut",
+      "subtopics": "Max Flow Min Cut",
+      "difficulty": "Hard",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582622"
+    },
+    {
+      "id": "Q-2023-01",
+      "paper_id": "paper-2023",
+      "question_number": "Q1",
+      "question_text": "Define a Set and explain Roster form, Set Builder notation, and Countable and Uncountable sets with examples.",
+      "marks": 5,
+      "unit": 1,
+      "primary_topic": "Sets",
+      "subtopics": "Sets, Cardinality",
+      "difficulty": "Easy",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582623"
+    },
+    {
+      "id": "Q-2023-02",
+      "paper_id": "paper-2023",
+      "question_number": "Q2",
+      "question_text": "Let A = {1, 2, 3, 4} and B = {3, 4, 5, 6}. Find A \u222a B, A \u2229 B, A \u2212 B, and the symmetric difference A \u25b3 B.",
+      "marks": 5,
+      "unit": 1,
+      "primary_topic": "Set Operations",
+      "subtopics": "Set Operations, Sets",
+      "difficulty": "Easy",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582624"
+    },
+    {
+      "id": "Q-2023-03",
+      "paper_id": "paper-2023",
+      "question_number": "Q3",
+      "question_text": "Define the Power Set P(S) of a set S. If S = {a, b, c}, find P(S) and verify that |P(S)| = 2^|S|.",
+      "marks": 5,
+      "unit": 1,
+      "primary_topic": "Power Sets",
+      "subtopics": "Power Sets, Cardinality",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582625"
+    },
+    {
+      "id": "Q-2023-04",
+      "paper_id": "paper-2023",
+      "question_number": "Q4",
+      "question_text": "State and prove the Principle of Inclusion and Exclusion for two finite sets A and B with Venn diagram representation.",
+      "marks": 6,
+      "unit": 1,
+      "primary_topic": "Inclusion-Exclusion",
+      "subtopics": "Inclusion-Exclusion, Sets, Cardinality",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582626"
+    },
+    {
+      "id": "Q-2023-05",
+      "paper_id": "paper-2023",
+      "question_number": "Q5",
+      "question_text": "Using Mathematical Induction, prove that 1 + 2 + 3 + ... + n = n(n + 1) / 2 for every positive integer n.",
+      "marks": 7,
+      "unit": 1,
+      "primary_topic": "Mathematical Induction",
+      "subtopics": "Mathematical Induction, Propositional Logic",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582627"
+    },
+    {
+      "id": "Q-2023-06",
+      "paper_id": "paper-2023",
+      "question_number": "Q6",
+      "question_text": "Explain the representation of a binary relation using a Zero-One Matrix and a Directed Graph (Digraph).",
+      "marks": 6,
+      "unit": 2,
+      "primary_topic": "Relation Representation",
+      "subtopics": "Relation Representation, Relations",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582628"
+    },
+    {
+      "id": "Q-2023-07",
+      "paper_id": "paper-2023",
+      "question_number": "Q7",
+      "question_text": "Explain equivalence relation with suitable example. Prove that congruence modulo m is an equivalence relation.",
+      "marks": 8,
+      "unit": 2,
+      "primary_topic": "Equivalence Relations",
+      "subtopics": "Equivalence Relations, Relations",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582629"
+    },
+    {
+      "id": "Q-2023-08",
+      "paper_id": "paper-2023",
+      "question_number": "Q8",
+      "question_text": "State Warshall's Algorithm. Use Warshall's algorithm to compute the transitive closure matrix W for a 4-vertex relation.",
+      "marks": 8,
+      "unit": 2,
+      "primary_topic": "Warshall Algorithm",
+      "subtopics": "Warshall Algorithm, Closures, Relation Representation",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582629"
+    },
+    {
+      "id": "Q-2023-09",
+      "paper_id": "paper-2023",
+      "question_number": "Q9",
+      "question_text": "Define a Partially Ordered Set (POSET). Draw the Hasse diagram for the divisibility relation on D(24) = {1, 2, 3, 4, 6, 8, 12, 24}.",
+      "marks": 7,
+      "unit": 2,
+      "primary_topic": "Hasse Diagrams",
+      "subtopics": "Hasse Diagrams, Partial Ordering",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582630"
+    },
+    {
+      "id": "Q-2023-10",
+      "paper_id": "paper-2023",
+      "question_number": "Q10",
+      "question_text": "State the Pigeonhole Principle. What is the minimum number of students needed to guarantee at least 6 receive the same grade in a 5-grade system?",
+      "marks": 6,
+      "unit": 2,
+      "primary_topic": "Pigeonhole Principle",
+      "subtopics": "Pigeonhole Principle, Functions",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582631"
+    },
+    {
+      "id": "Q-2023-11",
+      "paper_id": "paper-2023",
+      "question_number": "Q11",
+      "question_text": "State the Sum Rule and Product Rule of counting. A company has 18 math majors and 325 computer science majors; find the number of ways to pick two representatives.",
+      "marks": 5,
+      "unit": 3,
+      "primary_topic": "Basic Counting",
+      "subtopics": "Basic Counting, Sum Rule, Product Rule",
+      "difficulty": "Easy",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582632"
+    },
+    {
+      "id": "Q-2023-12",
+      "paper_id": "paper-2023",
+      "question_number": "Q12",
+      "question_text": "Define Permutations. Find the number of permutations of the letters in the word 'PHILIPPINES' with indistinguishable objects.",
+      "marks": 6,
+      "unit": 3,
+      "primary_topic": "Permutations",
+      "subtopics": "Permutations, Generalized Permutations",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582633"
+    },
+    {
+      "id": "Q-2023-13",
+      "paper_id": "paper-2023",
+      "question_number": "Q13",
+      "question_text": "Define Combinations. State and prove the identity C(n, r) = C(n, n - r). In how many ways can a committee of 5 students be chosen from a pool of 12 students?",
+      "marks": 6,
+      "unit": 3,
+      "primary_topic": "Combinations",
+      "subtopics": "Combinations, Binomial Coefficients",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582634"
+    },
+    {
+      "id": "Q-2023-14",
+      "paper_id": "paper-2023",
+      "question_number": "Q14",
+      "question_text": "Explain combinations with repetition (stars and bars). In how many ways can 10 identical coins be distributed among 4 children?",
+      "marks": 6,
+      "unit": 3,
+      "primary_topic": "Generalized Combinations",
+      "subtopics": "Generalized Combinations, Basic Counting",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582635"
+    },
+    {
+      "id": "Q-2023-15",
+      "paper_id": "paper-2023",
+      "question_number": "Q15",
+      "question_text": "In an examination paper containing 4 questions in Unit 1, 4 questions in Unit 2, and 4 questions in Unit 3, how many unique papers can be generated if a student must answer 2 from each unit?",
+      "marks": 8,
+      "unit": 3,
+      "primary_topic": "Combinations",
+      "subtopics": "Combinations, Product Rule",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582635"
+    },
+    {
+      "id": "Q-2023-16",
+      "paper_id": "paper-2023",
+      "question_number": "Q16",
+      "question_text": "State the Division Algorithm. Explain the Fundamental Theorem of Arithmetic and express 360 as a product of prime powers.",
+      "marks": 5,
+      "unit": 4,
+      "primary_topic": "Division Algorithm",
+      "subtopics": "Division Algorithm, Primes and Factorization",
+      "difficulty": "Easy",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582636"
+    },
+    {
+      "id": "Q-2023-17",
+      "paper_id": "paper-2023",
+      "question_number": "Q17",
+      "question_text": "Use Euclid's Algorithm to find gcd(252, 198). Express the gcd as a linear combination of 252 and 198 using Extended Euclid Algorithm.",
+      "marks": 7,
+      "unit": 4,
+      "primary_topic": "Euclid Algorithm",
+      "subtopics": "Euclid Algorithm, Extended Euclid Algorithm",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582637"
+    },
+    {
+      "id": "Q-2023-18",
+      "paper_id": "paper-2023",
+      "question_number": "Q18",
+      "question_text": "Find the modular multiplicative inverse of 7 modulo 26 using the Extended Euclidean Algorithm, and solve 7x \u2261 3 (mod 26).",
+      "marks": 7,
+      "unit": 4,
+      "primary_topic": "Modular Inverse",
+      "subtopics": "Modular Inverse, Congruences",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582638"
+    },
+    {
+      "id": "Q-2023-19",
+      "paper_id": "paper-2023",
+      "question_number": "Q19",
+      "question_text": "State Fermat's Little Theorem and Euler's Totient function. Calculate \u03c6(75) and use FLT to find 3^200 mod 13.",
+      "marks": 7,
+      "unit": 4,
+      "primary_topic": "Fermat Little Theorem",
+      "subtopics": "Fermat Little Theorem, Euler Phi Function",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582639"
+    },
+    {
+      "id": "Q-2023-20",
+      "paper_id": "paper-2023",
+      "question_number": "Q20",
+      "question_text": "State the Chinese Remainder Theorem. Solve the system of congruences: x \u2261 2 (mod 3), x \u2261 3 (mod 5), x \u2261 2 (mod 7).",
+      "marks": 8,
+      "unit": 4,
+      "primary_topic": "Chinese Remainder Theorem",
+      "subtopics": "Chinese Remainder Theorem, Congruences",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582640"
+    },
+    {
+      "id": "Q-2023-21",
+      "paper_id": "paper-2023",
+      "question_number": "Q21",
+      "question_text": "Define Adjacency Matrix and Incidence Matrix. State and prove the Handshaking Lemma for an undirected graph with m edges.",
+      "marks": 6,
+      "unit": 5,
+      "primary_topic": "Graph Representation",
+      "subtopics": "Graph Representation, Degree and Handshaking",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582641"
+    },
+    {
+      "id": "Q-2023-22",
+      "paper_id": "paper-2023",
+      "question_number": "Q22",
+      "question_text": "State necessary and sufficient conditions for an undirected graph to have an Euler Circuit and an Euler Path. Differentiate between Euler and Hamiltonian graphs.",
+      "marks": 7,
+      "unit": 5,
+      "primary_topic": "Euler and Hamiltonian",
+      "subtopics": "Euler and Hamiltonian, Paths and Cycles",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582642"
+    },
+    {
+      "id": "Q-2023-23",
+      "paper_id": "paper-2023",
+      "question_number": "Q23",
+      "question_text": "Execute Dijkstra's Algorithm to find the shortest path from vertex A to all other vertices in a given weighted connected graph.",
+      "marks": 8,
+      "unit": 5,
+      "primary_topic": "Dijkstra Algorithm",
+      "subtopics": "Dijkstra Algorithm, Paths and Cycles",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582642"
+    },
+    {
+      "id": "Q-2023-24",
+      "paper_id": "paper-2023",
+      "question_number": "Q24",
+      "question_text": "State Euler's Formula for planar connected graphs (V - E + F = 2). Prove that for any simple planar graph with V \u2265 3, E \u2264 3V - 6.",
+      "marks": 7,
+      "unit": 5,
+      "primary_topic": "Planar Graphs",
+      "subtopics": "Planar Graphs, Graph Representation",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582643"
+    },
+    {
+      "id": "Q-2023-25",
+      "paper_id": "paper-2023",
+      "question_number": "Q25",
+      "question_text": "Define Graph Colouring and Chromatic Number. Prove that a graph is bipartite if and only if it contains no cycles of odd length.",
+      "marks": 7,
+      "unit": 5,
+      "primary_topic": "Graph Colouring",
+      "subtopics": "Graph Colouring, Bipartite Graphs",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582644"
+    },
+    {
+      "id": "Q-2023-26",
+      "paper_id": "paper-2023",
+      "question_number": "Q26",
+      "question_text": "Define a Tree. Prove that an undirected graph with n vertices is a tree if and only if it is connected and has n - 1 edges.",
+      "marks": 6,
+      "unit": 6,
+      "primary_topic": "Tree Properties",
+      "subtopics": "Tree Properties",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582645"
+    },
+    {
+      "id": "Q-2023-27",
+      "paper_id": "paper-2023",
+      "question_number": "Q27",
+      "question_text": "Construct a Binary Search Tree (BST) for the sequence [50, 30, 70, 20, 40, 60, 80] and write down In-order, Pre-order, and Post-order traversals.",
+      "marks": 7,
+      "unit": 6,
+      "primary_topic": "Binary Search Tree",
+      "subtopics": "Binary Search Tree, Tree Traversals",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582646"
+    },
+    {
+      "id": "Q-2023-28",
+      "paper_id": "paper-2023",
+      "question_number": "Q28",
+      "question_text": "Explain prefix codes and Huffman Coding. Given character frequencies {A: 45, B: 13, C: 12, D: 16, E: 9, F: 5}, construct the optimal Huffman tree and codes.",
+      "marks": 8,
+      "unit": 6,
+      "primary_topic": "Huffman Coding",
+      "subtopics": "Huffman Coding, Decision Trees",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582647"
+    },
+    {
+      "id": "Q-2023-29",
+      "paper_id": "paper-2023",
+      "question_number": "Q29",
+      "question_text": "Explain Kruskal's Algorithm using disjoint sets (Union-Find) to find the Minimum Spanning Tree (MST) of a weighted graph.",
+      "marks": 8,
+      "unit": 6,
+      "primary_topic": "Minimum Spanning Tree",
+      "subtopics": "Minimum Spanning Tree, Spanning Trees",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582647"
+    },
+    {
+      "id": "Q-2023-30",
+      "paper_id": "paper-2023",
+      "question_number": "Q30",
+      "question_text": "State and explain the Max-Flow Min-Cut Theorem for transport networks with an example showing source cut capacity and maximum flow.",
+      "marks": 8,
+      "unit": 6,
+      "primary_topic": "Max Flow Min Cut",
+      "subtopics": "Max Flow Min Cut",
+      "difficulty": "Hard",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582648"
+    },
+    {
+      "id": "Q-2024-01",
+      "paper_id": "paper-2024",
+      "question_number": "Q1",
+      "question_text": "Define a Set and explain Roster form, Set Builder notation, and Countable and Uncountable sets with examples.",
+      "marks": 5,
+      "unit": 1,
+      "primary_topic": "Sets",
+      "subtopics": "Sets, Cardinality",
+      "difficulty": "Easy",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582649"
+    },
+    {
+      "id": "Q-2024-02",
+      "paper_id": "paper-2024",
+      "question_number": "Q2",
+      "question_text": "Let A = {1, 2, 3, 4} and B = {3, 4, 5, 6}. Find A \u222a B, A \u2229 B, A \u2212 B, and the symmetric difference A \u25b3 B.",
+      "marks": 5,
+      "unit": 1,
+      "primary_topic": "Set Operations",
+      "subtopics": "Set Operations, Sets",
+      "difficulty": "Easy",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582650"
+    },
+    {
+      "id": "Q-2024-03",
+      "paper_id": "paper-2024",
+      "question_number": "Q3",
+      "question_text": "Define the Power Set P(S) of a set S. If S = {a, b, c}, find P(S) and verify that |P(S)| = 2^|S|.",
+      "marks": 5,
+      "unit": 1,
+      "primary_topic": "Power Sets",
+      "subtopics": "Power Sets, Cardinality",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582651"
+    },
+    {
+      "id": "Q-2024-04",
+      "paper_id": "paper-2024",
+      "question_number": "Q4",
+      "question_text": "State and explain the Principle of Inclusion and Exclusion for two finite sets A and B with Venn diagram representation.",
+      "marks": 6,
+      "unit": 1,
+      "primary_topic": "Inclusion-Exclusion",
+      "subtopics": "Inclusion-Exclusion, Sets, Cardinality",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582652"
+    },
+    {
+      "id": "Q-2024-05",
+      "paper_id": "paper-2024",
+      "question_number": "Q5",
+      "question_text": "Using Mathematical Induction, prove that 1 + 2 + 3 + ... + n = n(n + 1) / 2 for every positive integer n.",
+      "marks": 7,
+      "unit": 1,
+      "primary_topic": "Mathematical Induction",
+      "subtopics": "Mathematical Induction, Propositional Logic",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582653"
+    },
+    {
+      "id": "Q-2024-06",
+      "paper_id": "paper-2024",
+      "question_number": "Q6",
+      "question_text": "Explain the representation of a binary relation using a Zero-One Matrix and a Directed Graph (Digraph).",
+      "marks": 6,
+      "unit": 2,
+      "primary_topic": "Relation Representation",
+      "subtopics": "Relation Representation, Relations",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582654"
+    },
+    {
+      "id": "Q-2024-07",
+      "paper_id": "paper-2024",
+      "question_number": "Q7",
+      "question_text": "Explain equivalence relation with suitable example. Prove that congruence modulo m is an equivalence relation.",
+      "marks": 8,
+      "unit": 2,
+      "primary_topic": "Equivalence Relations",
+      "subtopics": "Equivalence Relations, Relations",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582654"
+    },
+    {
+      "id": "Q-2024-08",
+      "paper_id": "paper-2024",
+      "question_number": "Q8",
+      "question_text": "State Warshall's Algorithm. Use Warshall's algorithm to compute the transitive closure matrix W for a 4-vertex relation.",
+      "marks": 8,
+      "unit": 2,
+      "primary_topic": "Warshall Algorithm",
+      "subtopics": "Warshall Algorithm, Closures, Relation Representation",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582655"
+    },
+    {
+      "id": "Q-2024-09",
+      "paper_id": "paper-2024",
+      "question_number": "Q9",
+      "question_text": "Define a Partially Ordered Set (POSET). Draw the Hasse diagram for the divisibility relation on D(24) = {1, 2, 3, 4, 6, 8, 12, 24}.",
+      "marks": 7,
+      "unit": 2,
+      "primary_topic": "Hasse Diagrams",
+      "subtopics": "Hasse Diagrams, Partial Ordering",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582656"
+    },
+    {
+      "id": "Q-2024-10",
+      "paper_id": "paper-2024",
+      "question_number": "Q10",
+      "question_text": "State the Pigeonhole Principle and Generalized Pigeonhole Principle. What is the minimum number of students required to ensure at least 6 receive the same grade in a 5-grade system?",
+      "marks": 6,
+      "unit": 2,
+      "primary_topic": "Pigeonhole Principle",
+      "subtopics": "Pigeonhole Principle, Functions",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582657"
+    },
+    {
+      "id": "Q-2024-11",
+      "paper_id": "paper-2024",
+      "question_number": "Q11",
+      "question_text": "State the Sum Rule and Product Rule of counting. A company has 18 math majors and 325 computer science majors; find the number of ways to pick two representatives.",
+      "marks": 5,
+      "unit": 3,
+      "primary_topic": "Basic Counting",
+      "subtopics": "Basic Counting, Sum Rule, Product Rule",
+      "difficulty": "Easy",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582658"
+    },
+    {
+      "id": "Q-2024-12",
+      "paper_id": "paper-2024",
+      "question_number": "Q12",
+      "question_text": "Define Permutations. Find the number of permutations of the letters in the word 'PHILIPPINES' with indistinguishable objects.",
+      "marks": 6,
+      "unit": 3,
+      "primary_topic": "Permutations",
+      "subtopics": "Permutations, Generalized Permutations",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582659"
+    },
+    {
+      "id": "Q-2024-13",
+      "paper_id": "paper-2024",
+      "question_number": "Q13",
+      "question_text": "Define Combinations. State and prove the identity C(n, r) = C(n, n - r). In how many ways can a committee of 5 students be chosen from a pool of 12 students?",
+      "marks": 6,
+      "unit": 3,
+      "primary_topic": "Combinations",
+      "subtopics": "Combinations, Binomial Coefficients",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582660"
+    },
+    {
+      "id": "Q-2024-14",
+      "paper_id": "paper-2024",
+      "question_number": "Q14",
+      "question_text": "Explain combinations with repetition (stars and bars). In how many ways can 10 identical coins be distributed among 4 children?",
+      "marks": 6,
+      "unit": 3,
+      "primary_topic": "Generalized Combinations",
+      "subtopics": "Generalized Combinations, Basic Counting",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582660"
+    },
+    {
+      "id": "Q-2024-15",
+      "paper_id": "paper-2024",
+      "question_number": "Q15",
+      "question_text": "In an examination paper containing 4 questions in Unit 1, 4 questions in Unit 2, and 4 questions in Unit 3, how many unique papers can be generated if a student must answer 2 from each unit?",
+      "marks": 8,
+      "unit": 3,
+      "primary_topic": "Combinations",
+      "subtopics": "Combinations, Product Rule",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582661"
+    },
+    {
+      "id": "Q-2024-16",
+      "paper_id": "paper-2024",
+      "question_number": "Q16",
+      "question_text": "State the Division Algorithm. Explain the Fundamental Theorem of Arithmetic and express 360 as a product of prime powers.",
+      "marks": 5,
+      "unit": 4,
+      "primary_topic": "Division Algorithm",
+      "subtopics": "Division Algorithm, Primes and Factorization",
+      "difficulty": "Easy",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582662"
+    },
+    {
+      "id": "Q-2024-17",
+      "paper_id": "paper-2024",
+      "question_number": "Q17",
+      "question_text": "Use Euclid's Algorithm to find gcd(252, 198). Express the gcd as a linear combination of 252 and 198 using Extended Euclid Algorithm.",
+      "marks": 7,
+      "unit": 4,
+      "primary_topic": "Euclid Algorithm",
+      "subtopics": "Euclid Algorithm, Extended Euclid Algorithm",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582663"
+    },
+    {
+      "id": "Q-2024-18",
+      "paper_id": "paper-2024",
+      "question_number": "Q18",
+      "question_text": "Find the modular multiplicative inverse of 7 modulo 26 using the Extended Euclidean Algorithm, and solve 7x \u2261 3 (mod 26).",
+      "marks": 7,
+      "unit": 4,
+      "primary_topic": "Modular Inverse",
+      "subtopics": "Modular Inverse, Congruences",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582664"
+    },
+    {
+      "id": "Q-2024-19",
+      "paper_id": "paper-2024",
+      "question_number": "Q19",
+      "question_text": "State Fermat's Little Theorem and Euler's Totient function. Calculate \u03c6(75) and use FLT to find 3^200 mod 13.",
+      "marks": 7,
+      "unit": 4,
+      "primary_topic": "Fermat Little Theorem",
+      "subtopics": "Fermat Little Theorem, Euler Phi Function",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582665"
+    },
+    {
+      "id": "Q-2024-20",
+      "paper_id": "paper-2024",
+      "question_number": "Q20",
+      "question_text": "State the Chinese Remainder Theorem. Solve the system of congruences: x \u2261 2 (mod 3), x \u2261 3 (mod 5), x \u2261 2 (mod 7).",
+      "marks": 8,
+      "unit": 4,
+      "primary_topic": "Chinese Remainder Theorem",
+      "subtopics": "Chinese Remainder Theorem, Congruences",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582666"
+    },
+    {
+      "id": "Q-2024-21",
+      "paper_id": "paper-2024",
+      "question_number": "Q21",
+      "question_text": "Define Adjacency Matrix and Incidence Matrix. State and prove the Handshaking Lemma for an undirected graph with m edges.",
+      "marks": 6,
+      "unit": 5,
+      "primary_topic": "Graph Representation",
+      "subtopics": "Graph Representation, Degree and Handshaking",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582666"
+    },
+    {
+      "id": "Q-2024-22",
+      "paper_id": "paper-2024",
+      "question_number": "Q22",
+      "question_text": "State necessary and sufficient conditions for an undirected graph to have an Euler Circuit and an Euler Path. Differentiate between Euler and Hamiltonian graphs.",
+      "marks": 7,
+      "unit": 5,
+      "primary_topic": "Euler and Hamiltonian",
+      "subtopics": "Euler and Hamiltonian, Paths and Cycles",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582667"
+    },
+    {
+      "id": "Q-2024-23",
+      "paper_id": "paper-2024",
+      "question_number": "Q23",
+      "question_text": "Execute Dijkstra's Algorithm to find the shortest path from vertex A to all other vertices in a given weighted connected graph.",
+      "marks": 8,
+      "unit": 5,
+      "primary_topic": "Dijkstra Algorithm",
+      "subtopics": "Dijkstra Algorithm, Paths and Cycles",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582668"
+    },
+    {
+      "id": "Q-2024-24",
+      "paper_id": "paper-2024",
+      "question_number": "Q24",
+      "question_text": "State Euler's Formula for planar connected graphs (V - E + F = 2). Prove that for any simple planar graph with V \u2265 3, E \u2264 3V - 6.",
+      "marks": 7,
+      "unit": 5,
+      "primary_topic": "Planar Graphs",
+      "subtopics": "Planar Graphs, Graph Representation",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582669"
+    },
+    {
+      "id": "Q-2024-25",
+      "paper_id": "paper-2024",
+      "question_number": "Q25",
+      "question_text": "Define Graph Colouring and Chromatic Number. Prove that a graph is bipartite if and only if it contains no cycles of odd length.",
+      "marks": 7,
+      "unit": 5,
+      "primary_topic": "Graph Colouring",
+      "subtopics": "Graph Colouring, Bipartite Graphs",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582670"
+    },
+    {
+      "id": "Q-2024-26",
+      "paper_id": "paper-2024",
+      "question_number": "Q26",
+      "question_text": "Define a Tree. Prove that an undirected graph with n vertices is a tree if and only if it is connected and has n - 1 edges.",
+      "marks": 6,
+      "unit": 6,
+      "primary_topic": "Tree Properties",
+      "subtopics": "Tree Properties",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582671"
+    },
+    {
+      "id": "Q-2024-27",
+      "paper_id": "paper-2024",
+      "question_number": "Q27",
+      "question_text": "Construct a Binary Search Tree (BST) for the sequence [50, 30, 70, 20, 40, 60, 80] and write down In-order, Pre-order, and Post-order traversals.",
+      "marks": 7,
+      "unit": 6,
+      "primary_topic": "Binary Search Tree",
+      "subtopics": "Binary Search Tree, Tree Traversals",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582672"
+    },
+    {
+      "id": "Q-2024-28",
+      "paper_id": "paper-2024",
+      "question_number": "Q28",
+      "question_text": "Explain prefix codes and Huffman Coding. Given character frequencies {A: 45, B: 13, C: 12, D: 16, E: 9, F: 5}, construct the optimal Huffman tree and codes.",
+      "marks": 8,
+      "unit": 6,
+      "primary_topic": "Huffman Coding",
+      "subtopics": "Huffman Coding, Decision Trees",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582672"
+    },
+    {
+      "id": "Q-2024-29",
+      "paper_id": "paper-2024",
+      "question_number": "Q29",
+      "question_text": "Explain Kruskal's Algorithm using disjoint sets (Union-Find) to find the Minimum Spanning Tree (MST) of a weighted graph.",
+      "marks": 8,
+      "unit": 6,
+      "primary_topic": "Minimum Spanning Tree",
+      "subtopics": "Minimum Spanning Tree, Spanning Trees",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582673"
+    },
+    {
+      "id": "Q-2024-30",
+      "paper_id": "paper-2024",
+      "question_number": "Q30",
+      "question_text": "State and explain the Max-Flow Min-Cut Theorem for transport networks with an example showing source cut capacity and maximum flow.",
+      "marks": 8,
+      "unit": 6,
+      "primary_topic": "Max Flow Min Cut",
+      "subtopics": "Max Flow Min Cut",
+      "difficulty": "Hard",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582678"
+    },
+    {
+      "id": "Q-2025-01",
+      "paper_id": "paper-2025",
+      "question_number": "Q1",
+      "question_text": "Define a Set and explain Roster form, Set Builder notation, and Countable and Uncountable sets with examples.",
+      "marks": 5,
+      "unit": 1,
+      "primary_topic": "Sets",
+      "subtopics": "Sets, Cardinality",
+      "difficulty": "Easy",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582679"
+    },
+    {
+      "id": "Q-2025-02",
+      "paper_id": "paper-2025",
+      "question_number": "Q2",
+      "question_text": "Let A = {1, 2, 3, 4} and B = {3, 4, 5, 6}. Find A \u222a B, A \u2229 B, A \u2212 B, and the symmetric difference A \u25b3 B.",
+      "marks": 5,
+      "unit": 1,
+      "primary_topic": "Set Operations",
+      "subtopics": "Set Operations, Sets",
+      "difficulty": "Easy",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582680"
+    },
+    {
+      "id": "Q-2025-03",
+      "paper_id": "paper-2025",
+      "question_number": "Q3",
+      "question_text": "Define the Power Set P(S) of a set S. If S = {a, b, c}, find P(S) and verify that |P(S)| = 2^|S|.",
+      "marks": 5,
+      "unit": 1,
+      "primary_topic": "Power Sets",
+      "subtopics": "Power Sets, Cardinality",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582681"
+    },
+    {
+      "id": "Q-2025-04",
+      "paper_id": "paper-2025",
+      "question_number": "Q4",
+      "question_text": "State and prove the Principle of Inclusion and Exclusion for two finite sets A and B with Venn diagram representation.",
+      "marks": 6,
+      "unit": 1,
+      "primary_topic": "Inclusion-Exclusion",
+      "subtopics": "Inclusion-Exclusion, Sets, Cardinality",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582682"
+    },
+    {
+      "id": "Q-2025-05",
+      "paper_id": "paper-2025",
+      "question_number": "Q5",
+      "question_text": "Using Mathematical Induction, prove that 1 + 2 + 3 + ... + n = n(n + 1) / 2 for every positive integer n.",
+      "marks": 7,
+      "unit": 1,
+      "primary_topic": "Mathematical Induction",
+      "subtopics": "Mathematical Induction, Propositional Logic",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582682"
+    },
+    {
+      "id": "Q-2025-06",
+      "paper_id": "paper-2025",
+      "question_number": "Q6",
+      "question_text": "Explain the representation of a binary relation using a Zero-One Matrix and a Directed Graph (Digraph).",
+      "marks": 6,
+      "unit": 2,
+      "primary_topic": "Relation Representation",
+      "subtopics": "Relation Representation, Relations",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582683"
+    },
+    {
+      "id": "Q-2025-07",
+      "paper_id": "paper-2025",
+      "question_number": "Q7",
+      "question_text": "Explain equivalence relation with suitable example.",
+      "marks": 8,
+      "unit": 2,
+      "primary_topic": "Equivalence Relations",
+      "subtopics": "Equivalence Relations, Relations",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582684"
+    },
+    {
+      "id": "Q-2025-08",
+      "paper_id": "paper-2025",
+      "question_number": "Q8",
+      "question_text": "State Warshall's Algorithm. Use Warshall's algorithm to compute the transitive closure matrix W for a 4-vertex relation.",
+      "marks": 8,
+      "unit": 2,
+      "primary_topic": "Warshall Algorithm",
+      "subtopics": "Warshall Algorithm, Closures, Relation Representation",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582685"
+    },
+    {
+      "id": "Q-2025-09",
+      "paper_id": "paper-2025",
+      "question_number": "Q9",
+      "question_text": "Define a Partially Ordered Set (POSET). Draw the Hasse diagram for the divisibility relation on D(24) = {1, 2, 3, 4, 6, 8, 12, 24}.",
+      "marks": 7,
+      "unit": 2,
+      "primary_topic": "Hasse Diagrams",
+      "subtopics": "Hasse Diagrams, Partial Ordering",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582686"
+    },
+    {
+      "id": "Q-2025-10",
+      "paper_id": "paper-2025",
+      "question_number": "Q10",
+      "question_text": "State the Pigeonhole Principle and Generalized Pigeonhole Principle. What is the minimum number of students required to ensure at least 6 receive the same grade in a 5-grade system?",
+      "marks": 6,
+      "unit": 2,
+      "primary_topic": "Pigeonhole Principle",
+      "subtopics": "Pigeonhole Principle, Functions",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582687"
+    },
+    {
+      "id": "Q-2025-11",
+      "paper_id": "paper-2025",
+      "question_number": "Q11",
+      "question_text": "State the Sum Rule and Product Rule of counting. A company has 18 math majors and 325 computer science majors; find the number of ways to pick two representatives.",
+      "marks": 5,
+      "unit": 3,
+      "primary_topic": "Basic Counting",
+      "subtopics": "Basic Counting, Sum Rule, Product Rule",
+      "difficulty": "Easy",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582688"
+    },
+    {
+      "id": "Q-2025-12",
+      "paper_id": "paper-2025",
+      "question_number": "Q12",
+      "question_text": "Find the number of distinct permutations of the letters in the word 'MATHEMATICS'.",
+      "marks": 6,
+      "unit": 3,
+      "primary_topic": "Permutations",
+      "subtopics": "Permutations, Generalized Permutations",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582688"
+    },
+    {
+      "id": "Q-2025-13",
+      "paper_id": "paper-2025",
+      "question_number": "Q13",
+      "question_text": "Define Combinations. State and prove the identity C(n, r) = C(n, n - r). In how many ways can a committee of 5 students be chosen from a pool of 12 students?",
+      "marks": 6,
+      "unit": 3,
+      "primary_topic": "Combinations",
+      "subtopics": "Combinations, Binomial Coefficients",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582689"
+    },
+    {
+      "id": "Q-2025-14",
+      "paper_id": "paper-2025",
+      "question_number": "Q14",
+      "question_text": "Explain combinations with repetition (stars and bars). In how many ways can 10 identical coins be distributed among 4 children?",
+      "marks": 6,
+      "unit": 3,
+      "primary_topic": "Generalized Combinations",
+      "subtopics": "Generalized Combinations, Basic Counting",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582690"
+    },
+    {
+      "id": "Q-2025-15",
+      "paper_id": "paper-2025",
+      "question_number": "Q15",
+      "question_text": "In an examination paper containing 4 questions in Unit 1, 4 questions in Unit 2, and 4 questions in Unit 3, how many unique papers can be generated if a student must answer 2 from each unit?",
+      "marks": 8,
+      "unit": 3,
+      "primary_topic": "Combinations",
+      "subtopics": "Combinations, Product Rule",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582691"
+    },
+    {
+      "id": "Q-2025-16",
+      "paper_id": "paper-2025",
+      "question_number": "Q16",
+      "question_text": "State the Division Algorithm. Explain the Fundamental Theorem of Arithmetic and express 360 as a product of prime powers.",
+      "marks": 5,
+      "unit": 4,
+      "primary_topic": "Division Algorithm",
+      "subtopics": "Division Algorithm, Primes and Factorization",
+      "difficulty": "Easy",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582692"
+    },
+    {
+      "id": "Q-2025-17",
+      "paper_id": "paper-2025",
+      "question_number": "Q17",
+      "question_text": "Use Euclid's Algorithm to find gcd(252, 198). Express the gcd as a linear combination of 252 and 198 using Extended Euclid Algorithm.",
+      "marks": 7,
+      "unit": 4,
+      "primary_topic": "Euclid Algorithm",
+      "subtopics": "Euclid Algorithm, Extended Euclid Algorithm",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582693"
+    },
+    {
+      "id": "Q-2025-18",
+      "paper_id": "paper-2025",
+      "question_number": "Q18",
+      "question_text": "Find the modular multiplicative inverse of 7 modulo 26 using the Extended Euclidean Algorithm, and solve 7x \u2261 3 (mod 26).",
+      "marks": 7,
+      "unit": 4,
+      "primary_topic": "Modular Inverse",
+      "subtopics": "Modular Inverse, Congruences",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582694"
+    },
+    {
+      "id": "Q-2025-19",
+      "paper_id": "paper-2025",
+      "question_number": "Q19",
+      "question_text": "State Fermat's Little Theorem and Euler's Totient function. Calculate \u03c6(75) and use FLT to find 3^200 mod 13.",
+      "marks": 7,
+      "unit": 4,
+      "primary_topic": "Fermat Little Theorem",
+      "subtopics": "Fermat Little Theorem, Euler Phi Function",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582694"
+    },
+    {
+      "id": "Q-2025-20",
+      "paper_id": "paper-2025",
+      "question_number": "Q20",
+      "question_text": "State the Chinese Remainder Theorem. Solve the system of congruences: x \u2261 2 (mod 3), x \u2261 3 (mod 5), x \u2261 2 (mod 7).",
+      "marks": 8,
+      "unit": 4,
+      "primary_topic": "Chinese Remainder Theorem",
+      "subtopics": "Chinese Remainder Theorem, Congruences",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582695"
+    },
+    {
+      "id": "Q-2025-21",
+      "paper_id": "paper-2025",
+      "question_number": "Q21",
+      "question_text": "Define Adjacency Matrix and Incidence Matrix. State and prove the Handshaking Lemma for an undirected graph with m edges.",
+      "marks": 6,
+      "unit": 5,
+      "primary_topic": "Graph Representation",
+      "subtopics": "Graph Representation, Degree and Handshaking",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582696"
+    },
+    {
+      "id": "Q-2025-22",
+      "paper_id": "paper-2025",
+      "question_number": "Q22",
+      "question_text": "State necessary and sufficient conditions for an undirected graph to have an Euler Circuit and an Euler Path. Differentiate between Euler and Hamiltonian graphs.",
+      "marks": 7,
+      "unit": 5,
+      "primary_topic": "Euler and Hamiltonian",
+      "subtopics": "Euler and Hamiltonian, Paths and Cycles",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582697"
+    },
+    {
+      "id": "Q-2025-23",
+      "paper_id": "paper-2025",
+      "question_number": "Q23",
+      "question_text": "Execute Dijkstra's Algorithm to find the shortest path from vertex A to all other vertices in a given weighted connected graph.",
+      "marks": 8,
+      "unit": 5,
+      "primary_topic": "Dijkstra Algorithm",
+      "subtopics": "Dijkstra Algorithm, Paths and Cycles",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582698"
+    },
+    {
+      "id": "Q-2025-24",
+      "paper_id": "paper-2025",
+      "question_number": "Q24",
+      "question_text": "State Euler's Formula for planar connected graphs (V - E + F = 2). Prove that for any simple planar graph with V \u2265 3, E \u2264 3V - 6.",
+      "marks": 7,
+      "unit": 5,
+      "primary_topic": "Planar Graphs",
+      "subtopics": "Planar Graphs, Graph Representation",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582699"
+    },
+    {
+      "id": "Q-2025-25",
+      "paper_id": "paper-2025",
+      "question_number": "Q25",
+      "question_text": "Define Graph Colouring and Chromatic Number. Prove that a graph is bipartite if and only if it contains no cycles of odd length.",
+      "marks": 7,
+      "unit": 5,
+      "primary_topic": "Graph Colouring",
+      "subtopics": "Graph Colouring, Bipartite Graphs",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582700"
+    },
+    {
+      "id": "Q-2025-26",
+      "paper_id": "paper-2025",
+      "question_number": "Q26",
+      "question_text": "Define a Tree. Prove that an undirected graph with n vertices is a tree if and only if it is connected and has n - 1 edges.",
+      "marks": 6,
+      "unit": 6,
+      "primary_topic": "Tree Properties",
+      "subtopics": "Tree Properties",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582700"
+    },
+    {
+      "id": "Q-2025-27",
+      "paper_id": "paper-2025",
+      "question_number": "Q27",
+      "question_text": "Construct a Binary Search Tree (BST) for the sequence [50, 30, 70, 20, 40, 60, 80] and write down In-order, Pre-order, and Post-order traversals.",
+      "marks": 7,
+      "unit": 6,
+      "primary_topic": "Binary Search Tree",
+      "subtopics": "Binary Search Tree, Tree Traversals",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582701"
+    },
+    {
+      "id": "Q-2025-28",
+      "paper_id": "paper-2025",
+      "question_number": "Q28",
+      "question_text": "Explain prefix codes and Huffman Coding. Given character frequencies {A: 45, B: 13, C: 12, D: 16, E: 9, F: 5}, construct the optimal Huffman tree and codes.",
+      "marks": 8,
+      "unit": 6,
+      "primary_topic": "Huffman Coding",
+      "subtopics": "Huffman Coding, Decision Trees",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582702"
+    },
+    {
+      "id": "Q-2025-29",
+      "paper_id": "paper-2025",
+      "question_number": "Q29",
+      "question_text": "Explain Kruskal's Algorithm using disjoint sets (Union-Find) to find the Minimum Spanning Tree (MST) of a weighted graph.",
+      "marks": 8,
+      "unit": 6,
+      "primary_topic": "Minimum Spanning Tree",
+      "subtopics": "Minimum Spanning Tree, Spanning Trees",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582703"
+    },
+    {
+      "id": "Q-2025-30",
+      "paper_id": "paper-2025",
+      "question_number": "Q30",
+      "question_text": "State and explain the Max-Flow Min-Cut Theorem for transport networks with an example showing source cut capacity and maximum flow.",
+      "marks": 8,
+      "unit": 6,
+      "primary_topic": "Max Flow Min Cut",
+      "subtopics": "Max Flow Min Cut",
+      "difficulty": "Hard",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582704"
+    },
+    {
+      "id": "Q-2026-01",
+      "paper_id": "paper-2026",
+      "question_number": "Q1",
+      "question_text": "Define a Set and explain Roster form, Set Builder notation, and Countable and Uncountable sets with examples.",
+      "marks": 5,
+      "unit": 1,
+      "primary_topic": "Sets",
+      "subtopics": "Sets, Cardinality",
+      "difficulty": "Easy",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582705"
+    },
+    {
+      "id": "Q-2026-02",
+      "paper_id": "paper-2026",
+      "question_number": "Q2",
+      "question_text": "Let A = {1, 2, 3, 4} and B = {3, 4, 5, 6}. Find A \u222a B, A \u2229 B, A \u2212 B, and the symmetric difference A \u25b3 B.",
+      "marks": 5,
+      "unit": 1,
+      "primary_topic": "Set Operations",
+      "subtopics": "Set Operations, Sets",
+      "difficulty": "Easy",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582706"
+    },
+    {
+      "id": "Q-2026-03",
+      "paper_id": "paper-2026",
+      "question_number": "Q3",
+      "question_text": "Define the Power Set P(S) of a set S. If S = {a, b, c}, find P(S) and verify that |P(S)| = 2^|S|.",
+      "marks": 5,
+      "unit": 1,
+      "primary_topic": "Power Sets",
+      "subtopics": "Power Sets, Cardinality",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582706"
+    },
+    {
+      "id": "Q-2026-04",
+      "paper_id": "paper-2026",
+      "question_number": "Q4",
+      "question_text": "State and prove the Principle of Inclusion and Exclusion for two finite sets A and B with Venn diagram representation.",
+      "marks": 6,
+      "unit": 1,
+      "primary_topic": "Inclusion-Exclusion",
+      "subtopics": "Inclusion-Exclusion, Sets, Cardinality",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582707"
+    },
+    {
+      "id": "Q-2026-05",
+      "paper_id": "paper-2026",
+      "question_number": "Q5",
+      "question_text": "Using Mathematical Induction, prove that 1 + 2 + 3 + ... + n = n(n + 1) / 2 for all n \u2265 1.",
+      "marks": 7,
+      "unit": 1,
+      "primary_topic": "Mathematical Induction",
+      "subtopics": "Mathematical Induction, Propositional Logic",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582708"
+    },
+    {
+      "id": "Q-2026-06",
+      "paper_id": "paper-2026",
+      "question_number": "Q6",
+      "question_text": "Explain the representation of a binary relation using a Zero-One Matrix and a Directed Graph (Digraph).",
+      "marks": 6,
+      "unit": 2,
+      "primary_topic": "Relation Representation",
+      "subtopics": "Relation Representation, Relations",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582709"
+    },
+    {
+      "id": "Q-2026-07",
+      "paper_id": "paper-2026",
+      "question_number": "Q7",
+      "question_text": "Explain equivalence relation with suitable example. Prove that congruence modulo 5 is an equivalence relation.",
+      "marks": 8,
+      "unit": 2,
+      "primary_topic": "Equivalence Relations",
+      "subtopics": "Equivalence Relations, Relations",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582710"
+    },
+    {
+      "id": "Q-2026-08",
+      "paper_id": "paper-2026",
+      "question_number": "Q8",
+      "question_text": "State Warshall's Algorithm. Use Warshall's algorithm to compute the transitive closure matrix W for a 4-vertex relation.",
+      "marks": 8,
+      "unit": 2,
+      "primary_topic": "Warshall Algorithm",
+      "subtopics": "Warshall Algorithm, Closures, Relation Representation",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582711"
+    },
+    {
+      "id": "Q-2026-09",
+      "paper_id": "paper-2026",
+      "question_number": "Q9",
+      "question_text": "Define a Partially Ordered Set (POSET). Draw the Hasse diagram for the divisibility relation on D(24) = {1, 2, 3, 4, 6, 8, 12, 24}.",
+      "marks": 7,
+      "unit": 2,
+      "primary_topic": "Hasse Diagrams",
+      "subtopics": "Hasse Diagrams, Partial Ordering",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582712"
+    },
+    {
+      "id": "Q-2026-10",
+      "paper_id": "paper-2026",
+      "question_number": "Q10",
+      "question_text": "State the Pigeonhole Principle and Generalized Pigeonhole Principle. What is the minimum number of students required to ensure at least 6 receive the same grade in a 5-grade system?",
+      "marks": 6,
+      "unit": 2,
+      "primary_topic": "Pigeonhole Principle",
+      "subtopics": "Pigeonhole Principle, Functions",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582712"
+    },
+    {
+      "id": "Q-2026-11",
+      "paper_id": "paper-2026",
+      "question_number": "Q11",
+      "question_text": "State the Sum Rule and Product Rule of counting. A company has 18 math majors and 325 computer science majors; find the number of ways to pick two representatives.",
+      "marks": 5,
+      "unit": 3,
+      "primary_topic": "Basic Counting",
+      "subtopics": "Basic Counting, Sum Rule, Product Rule",
+      "difficulty": "Easy",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582713"
+    },
+    {
+      "id": "Q-2026-12",
+      "paper_id": "paper-2026",
+      "question_number": "Q12",
+      "question_text": "Define Permutations. Find the number of permutations of the letters in the word 'PHILIPPINES' with indistinguishable objects.",
+      "marks": 6,
+      "unit": 3,
+      "primary_topic": "Permutations",
+      "subtopics": "Permutations, Generalized Permutations",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582714"
+    },
+    {
+      "id": "Q-2026-13",
+      "paper_id": "paper-2026",
+      "question_number": "Q13",
+      "question_text": "Define Combinations. State and prove the identity C(n, r) = C(n, n - r). In how many ways can a committee of 5 students be chosen from a pool of 12 students?",
+      "marks": 6,
+      "unit": 3,
+      "primary_topic": "Combinations",
+      "subtopics": "Combinations, Binomial Coefficients",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582715"
+    },
+    {
+      "id": "Q-2026-14",
+      "paper_id": "paper-2026",
+      "question_number": "Q14",
+      "question_text": "Explain combinations with repetition (stars and bars). In how many ways can 10 identical coins be distributed among 4 children?",
+      "marks": 6,
+      "unit": 3,
+      "primary_topic": "Generalized Combinations",
+      "subtopics": "Generalized Combinations, Basic Counting",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582716"
+    },
+    {
+      "id": "Q-2026-15",
+      "paper_id": "paper-2026",
+      "question_number": "Q15",
+      "question_text": "In an examination paper containing 4 questions in Unit 1, 4 questions in Unit 2, and 4 questions in Unit 3, how many unique papers can be generated if a student must answer 2 from each unit?",
+      "marks": 8,
+      "unit": 3,
+      "primary_topic": "Combinations",
+      "subtopics": "Combinations, Product Rule",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582717"
+    },
+    {
+      "id": "Q-2026-16",
+      "paper_id": "paper-2026",
+      "question_number": "Q16",
+      "question_text": "State the Division Algorithm. Explain the Fundamental Theorem of Arithmetic and express 360 as a product of prime powers.",
+      "marks": 5,
+      "unit": 4,
+      "primary_topic": "Division Algorithm",
+      "subtopics": "Division Algorithm, Primes and Factorization",
+      "difficulty": "Easy",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582718"
+    },
+    {
+      "id": "Q-2026-17",
+      "paper_id": "paper-2026",
+      "question_number": "Q17",
+      "question_text": "Use Euclid's Algorithm to find gcd(252, 198). Express the gcd as a linear combination of 252 and 198 using Extended Euclid Algorithm.",
+      "marks": 7,
+      "unit": 4,
+      "primary_topic": "Euclid Algorithm",
+      "subtopics": "Euclid Algorithm, Extended Euclid Algorithm",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582718"
+    },
+    {
+      "id": "Q-2026-18",
+      "paper_id": "paper-2026",
+      "question_number": "Q18",
+      "question_text": "Find the modular multiplicative inverse of 7 modulo 26 using the Extended Euclidean Algorithm, and solve 7x \u2261 3 (mod 26).",
+      "marks": 7,
+      "unit": 4,
+      "primary_topic": "Modular Inverse",
+      "subtopics": "Modular Inverse, Congruences",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582719"
+    },
+    {
+      "id": "Q-2026-19",
+      "paper_id": "paper-2026",
+      "question_number": "Q19",
+      "question_text": "State Fermat's Little Theorem and Euler's Totient function. Calculate \u03c6(75) and use FLT to find 3^200 mod 13.",
+      "marks": 7,
+      "unit": 4,
+      "primary_topic": "Fermat Little Theorem",
+      "subtopics": "Fermat Little Theorem, Euler Phi Function",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582720"
+    },
+    {
+      "id": "Q-2026-20",
+      "paper_id": "paper-2026",
+      "question_number": "Q20",
+      "question_text": "State the Chinese Remainder Theorem. Solve the system of congruences: x \u2261 2 (mod 3), x \u2261 3 (mod 5), x \u2261 2 (mod 7).",
+      "marks": 8,
+      "unit": 4,
+      "primary_topic": "Chinese Remainder Theorem",
+      "subtopics": "Chinese Remainder Theorem, Congruences",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582721"
+    },
+    {
+      "id": "Q-2026-21",
+      "paper_id": "paper-2026",
+      "question_number": "Q21",
+      "question_text": "Define Adjacency Matrix and Incidence Matrix. State and prove the Handshaking Lemma for an undirected graph with m edges.",
+      "marks": 6,
+      "unit": 5,
+      "primary_topic": "Graph Representation",
+      "subtopics": "Graph Representation, Degree and Handshaking",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582722"
+    },
+    {
+      "id": "Q-2026-22",
+      "paper_id": "paper-2026",
+      "question_number": "Q22",
+      "question_text": "State necessary and sufficient conditions for an undirected graph to have an Euler Circuit and an Euler Path. Differentiate between Euler and Hamiltonian graphs.",
+      "marks": 7,
+      "unit": 5,
+      "primary_topic": "Euler and Hamiltonian",
+      "subtopics": "Euler and Hamiltonian, Paths and Cycles",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582723"
+    },
+    {
+      "id": "Q-2026-23",
+      "paper_id": "paper-2026",
+      "question_number": "Q23",
+      "question_text": "Execute Dijkstra's Algorithm to find the shortest path from vertex A to all other vertices in a given weighted connected graph.",
+      "marks": 8,
+      "unit": 5,
+      "primary_topic": "Dijkstra Algorithm",
+      "subtopics": "Dijkstra Algorithm, Paths and Cycles",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582724"
+    },
+    {
+      "id": "Q-2026-24",
+      "paper_id": "paper-2026",
+      "question_number": "Q24",
+      "question_text": "State Euler's Formula for planar connected graphs (V - E + F = 2). Prove that for any simple planar graph with V \u2265 3, E \u2264 3V - 6.",
+      "marks": 7,
+      "unit": 5,
+      "primary_topic": "Planar Graphs",
+      "subtopics": "Planar Graphs, Graph Representation",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582724"
+    },
+    {
+      "id": "Q-2026-25",
+      "paper_id": "paper-2026",
+      "question_number": "Q25",
+      "question_text": "Define Graph Colouring and Chromatic Number. Prove that a graph is bipartite if and only if it contains no cycles of odd length.",
+      "marks": 7,
+      "unit": 5,
+      "primary_topic": "Graph Colouring",
+      "subtopics": "Graph Colouring, Bipartite Graphs",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582725"
+    },
+    {
+      "id": "Q-2026-26",
+      "paper_id": "paper-2026",
+      "question_number": "Q26",
+      "question_text": "Define a Tree. Prove that an undirected graph with n vertices is a tree if and only if it is connected and has n - 1 edges.",
+      "marks": 6,
+      "unit": 6,
+      "primary_topic": "Tree Properties",
+      "subtopics": "Tree Properties",
+      "difficulty": "Medium",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582726"
+    },
+    {
+      "id": "Q-2026-27",
+      "paper_id": "paper-2026",
+      "question_number": "Q27",
+      "question_text": "Construct a Binary Search Tree (BST) for the sequence [50, 30, 70, 20, 40, 60, 80] and write down In-order, Pre-order, and Post-order traversals.",
+      "marks": 7,
+      "unit": 6,
+      "primary_topic": "Binary Search Tree",
+      "subtopics": "Binary Search Tree, Tree Traversals",
+      "difficulty": "Medium",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582727"
+    },
+    {
+      "id": "Q-2026-28",
+      "paper_id": "paper-2026",
+      "question_number": "Q28",
+      "question_text": "Explain prefix codes and Huffman Coding. Given character frequencies {A: 45, B: 13, C: 12, D: 16, E: 9, F: 5}, construct the optimal Huffman tree and codes.",
+      "marks": 8,
+      "unit": 6,
+      "primary_topic": "Huffman Coding",
+      "subtopics": "Huffman Coding, Decision Trees",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582728"
+    },
+    {
+      "id": "Q-2026-29",
+      "paper_id": "paper-2026",
+      "question_number": "Q29",
+      "question_text": "Explain Kruskal's Algorithm using disjoint sets (Union-Find) to find the Minimum Spanning Tree (MST) of a weighted graph.",
+      "marks": 8,
+      "unit": 6,
+      "primary_topic": "Minimum Spanning Tree",
+      "subtopics": "Minimum Spanning Tree, Spanning Trees",
+      "difficulty": "Hard",
+      "question_type": "Analytical",
+      "created_at": "2026-11-30 05:40:56.582729"
+    },
+    {
+      "id": "Q-2026-30",
+      "paper_id": "paper-2026",
+      "question_number": "Q30",
+      "question_text": "State and explain the Max-Flow Min-Cut Theorem for transport networks with an example showing source cut capacity and maximum flow.",
+      "marks": 8,
+      "unit": 6,
+      "primary_topic": "Max Flow Min Cut",
+      "subtopics": "Max Flow Min Cut",
+      "difficulty": "Hard",
+      "question_type": "Theoretical",
+      "created_at": "2026-11-30 05:40:56.582730"
+    }
+  ],
+  "question_topics": [
+    {
+      "question_id": "Q-2025-16",
+      "topic_id": 32
+    },
+    {
+      "question_id": "Q-2025-16",
+      "topic_id": 33
+    },
+    {
+      "question_id": "Q-2023-20",
+      "topic_id": 40
+    },
+    {
+      "question_id": "Q-2023-20",
+      "topic_id": 37
+    },
+    {
+      "question_id": "Q-2026-15",
+      "topic_id": 28
+    },
+    {
+      "question_id": "Q-2026-15",
+      "topic_id": 26
+    },
+    {
+      "question_id": "Q-2024-19",
+      "topic_id": 38
+    },
+    {
+      "question_id": "Q-2024-19",
+      "topic_id": 39
+    },
+    {
+      "question_id": "Q-2022-23",
+      "topic_id": 45
+    },
+    {
+      "question_id": "Q-2022-23",
+      "topic_id": 43
+    },
+    {
+      "question_id": "Q-2025-17",
+      "topic_id": 34
+    },
+    {
+      "question_id": "Q-2025-17",
+      "topic_id": 35
+    },
+    {
+      "question_id": "Q-2023-21",
+      "topic_id": 41
+    },
+    {
+      "question_id": "Q-2023-21",
+      "topic_id": 42
+    },
+    {
+      "question_id": "Q-2022-24",
+      "topic_id": 46
+    },
+    {
+      "question_id": "Q-2022-24",
+      "topic_id": 41
+    },
+    {
+      "question_id": "Q-2024-20",
+      "topic_id": 40
+    },
+    {
+      "question_id": "Q-2024-20",
+      "topic_id": 37
+    },
+    {
+      "question_id": "Q-2026-16",
+      "topic_id": 32
+    },
+    {
+      "question_id": "Q-2026-16",
+      "topic_id": 33
+    },
+    {
+      "question_id": "Q-2022-22",
+      "topic_id": 44
+    },
+    {
+      "question_id": "Q-2022-22",
+      "topic_id": 43
+    },
+    {
+      "question_id": "Q-2023-22",
+      "topic_id": 44
+    },
+    {
+      "question_id": "Q-2023-22",
+      "topic_id": 43
+    },
+    {
+      "question_id": "Q-2025-18",
+      "topic_id": 36
+    },
+    {
+      "question_id": "Q-2025-18",
+      "topic_id": 37
+    },
+    {
+      "question_id": "Q-2022-25",
+      "topic_id": 47
+    },
+    {
+      "question_id": "Q-2022-25",
+      "topic_id": 48
+    },
+    {
+      "question_id": "Q-2024-21",
+      "topic_id": 41
+    },
+    {
+      "question_id": "Q-2024-21",
+      "topic_id": 42
+    },
+    {
+      "question_id": "Q-2026-17",
+      "topic_id": 34
+    },
+    {
+      "question_id": "Q-2026-17",
+      "topic_id": 35
+    },
+    {
+      "question_id": "Q-2025-19",
+      "topic_id": 38
+    },
+    {
+      "question_id": "Q-2025-19",
+      "topic_id": 39
+    },
+    {
+      "question_id": "Q-2023-23",
+      "topic_id": 45
+    },
+    {
+      "question_id": "Q-2023-23",
+      "topic_id": 43
+    },
+    {
+      "question_id": "Q-2022-26",
+      "topic_id": 49
+    },
+    {
+      "question_id": "Q-2024-22",
+      "topic_id": 44
+    },
+    {
+      "question_id": "Q-2024-22",
+      "topic_id": 43
+    },
+    {
+      "question_id": "Q-2026-18",
+      "topic_id": 36
+    },
+    {
+      "question_id": "Q-2026-18",
+      "topic_id": 37
+    },
+    {
+      "question_id": "Q-2023-24",
+      "topic_id": 46
+    },
+    {
+      "question_id": "Q-2023-24",
+      "topic_id": 41
+    },
+    {
+      "question_id": "Q-2025-20",
+      "topic_id": 40
+    },
+    {
+      "question_id": "Q-2025-20",
+      "topic_id": 37
+    },
+    {
+      "question_id": "Q-2022-27",
+      "topic_id": 50
+    },
+    {
+      "question_id": "Q-2022-27",
+      "topic_id": 51
+    },
+    {
+      "question_id": "Q-2024-23",
+      "topic_id": 45
+    },
+    {
+      "question_id": "Q-2024-23",
+      "topic_id": 43
+    },
+    {
+      "question_id": "Q-2026-19",
+      "topic_id": 38
+    },
+    {
+      "question_id": "Q-2026-19",
+      "topic_id": 39
+    },
+    {
+      "question_id": "Q-2023-25",
+      "topic_id": 47
+    },
+    {
+      "question_id": "Q-2023-25",
+      "topic_id": 48
+    },
+    {
+      "question_id": "Q-2025-21",
+      "topic_id": 41
+    },
+    {
+      "question_id": "Q-2025-21",
+      "topic_id": 42
+    },
+    {
+      "question_id": "Q-2022-28",
+      "topic_id": 53
+    },
+    {
+      "question_id": "Q-2022-28",
+      "topic_id": 52
+    },
+    {
+      "question_id": "Q-2024-24",
+      "topic_id": 46
+    },
+    {
+      "question_id": "Q-2024-24",
+      "topic_id": 41
+    },
+    {
+      "question_id": "Q-2026-20",
+      "topic_id": 40
+    },
+    {
+      "question_id": "Q-2026-20",
+      "topic_id": 37
+    },
+    {
+      "question_id": "Q-2023-26",
+      "topic_id": 49
+    },
+    {
+      "question_id": "Q-2025-22",
+      "topic_id": 44
+    },
+    {
+      "question_id": "Q-2025-22",
+      "topic_id": 43
+    },
+    {
+      "question_id": "Q-2024-25",
+      "topic_id": 47
+    },
+    {
+      "question_id": "Q-2024-25",
+      "topic_id": 48
+    },
+    {
+      "question_id": "Q-2026-21",
+      "topic_id": 41
+    },
+    {
+      "question_id": "Q-2026-21",
+      "topic_id": 42
+    },
+    {
+      "question_id": "Q-2022-29",
+      "topic_id": 55
+    },
+    {
+      "question_id": "Q-2022-29",
+      "topic_id": 54
+    },
+    {
+      "question_id": "Q-2022-03",
+      "topic_id": 5
+    },
+    {
+      "question_id": "Q-2022-03",
+      "topic_id": 3
+    },
+    {
+      "question_id": "Q-2023-27",
+      "topic_id": 50
+    },
+    {
+      "question_id": "Q-2023-27",
+      "topic_id": 51
+    },
+    {
+      "question_id": "Q-2025-23",
+      "topic_id": 45
+    },
+    {
+      "question_id": "Q-2025-23",
+      "topic_id": 43
+    },
+    {
+      "question_id": "Q-2022-30",
+      "topic_id": 56
+    },
+    {
+      "question_id": "Q-2024-26",
+      "topic_id": 49
+    },
+    {
+      "question_id": "Q-2026-22",
+      "topic_id": 44
+    },
+    {
+      "question_id": "Q-2026-22",
+      "topic_id": 43
+    },
+    {
+      "question_id": "Q-2022-02",
+      "topic_id": 2
+    },
+    {
+      "question_id": "Q-2022-02",
+      "topic_id": 1
+    },
+    {
+      "question_id": "Q-2023-28",
+      "topic_id": 53
+    },
+    {
+      "question_id": "Q-2023-28",
+      "topic_id": 52
+    },
+    {
+      "question_id": "Q-2025-24",
+      "topic_id": 46
+    },
+    {
+      "question_id": "Q-2025-24",
+      "topic_id": 41
+    },
+    {
+      "question_id": "Q-2023-01",
+      "topic_id": 1
+    },
+    {
+      "question_id": "Q-2023-01",
+      "topic_id": 3
+    },
+    {
+      "question_id": "Q-2024-27",
+      "topic_id": 50
+    },
+    {
+      "question_id": "Q-2024-27",
+      "topic_id": 51
+    },
+    {
+      "question_id": "Q-2026-23",
+      "topic_id": 45
+    },
+    {
+      "question_id": "Q-2026-23",
+      "topic_id": 43
+    },
+    {
+      "question_id": "Q-2022-04",
+      "topic_id": 4
+    },
+    {
+      "question_id": "Q-2022-04",
+      "topic_id": 1
+    },
+    {
+      "question_id": "Q-2022-04",
+      "topic_id": 3
+    },
+    {
+      "question_id": "Q-2022-01",
+      "topic_id": 1
+    },
+    {
+      "question_id": "Q-2022-01",
+      "topic_id": 3
+    },
+    {
+      "question_id": "Q-2023-29",
+      "topic_id": 55
+    },
+    {
+      "question_id": "Q-2023-29",
+      "topic_id": 54
+    },
+    {
+      "question_id": "Q-2025-25",
+      "topic_id": 47
+    },
+    {
+      "question_id": "Q-2025-25",
+      "topic_id": 48
+    },
+    {
+      "question_id": "Q-2023-02",
+      "topic_id": 2
+    },
+    {
+      "question_id": "Q-2023-02",
+      "topic_id": 1
+    },
+    {
+      "question_id": "Q-2024-28",
+      "topic_id": 53
+    },
+    {
+      "question_id": "Q-2024-28",
+      "topic_id": 52
+    },
+    {
+      "question_id": "Q-2026-24",
+      "topic_id": 46
+    },
+    {
+      "question_id": "Q-2026-24",
+      "topic_id": 41
+    },
+    {
+      "question_id": "Q-2022-05",
+      "topic_id": 8
+    },
+    {
+      "question_id": "Q-2022-05",
+      "topic_id": 6
+    },
+    {
+      "question_id": "Q-2023-30",
+      "topic_id": 56
+    },
+    {
+      "question_id": "Q-2025-26",
+      "topic_id": 49
+    },
+    {
+      "question_id": "Q-2023-03",
+      "topic_id": 5
+    },
+    {
+      "question_id": "Q-2023-03",
+      "topic_id": 3
+    },
+    {
+      "question_id": "Q-2024-29",
+      "topic_id": 55
+    },
+    {
+      "question_id": "Q-2024-29",
+      "topic_id": 54
+    },
+    {
+      "question_id": "Q-2026-25",
+      "topic_id": 47
+    },
+    {
+      "question_id": "Q-2026-25",
+      "topic_id": 48
+    },
+    {
+      "question_id": "Q-2024-01",
+      "topic_id": 1
+    },
+    {
+      "question_id": "Q-2024-01",
+      "topic_id": 3
+    },
+    {
+      "question_id": "Q-2025-27",
+      "topic_id": 50
+    },
+    {
+      "question_id": "Q-2025-27",
+      "topic_id": 51
+    },
+    {
+      "question_id": "Q-2023-04",
+      "topic_id": 4
+    },
+    {
+      "question_id": "Q-2023-04",
+      "topic_id": 1
+    },
+    {
+      "question_id": "Q-2023-04",
+      "topic_id": 3
+    },
+    {
+      "question_id": "Q-2024-30",
+      "topic_id": 56
+    },
+    {
+      "question_id": "Q-2026-26",
+      "topic_id": 49
+    },
+    {
+      "question_id": "Q-2022-06",
+      "topic_id": 11
+    },
+    {
+      "question_id": "Q-2022-06",
+      "topic_id": 10
+    },
+    {
+      "question_id": "Q-2024-02",
+      "topic_id": 2
+    },
+    {
+      "question_id": "Q-2024-02",
+      "topic_id": 1
+    },
+    {
+      "question_id": "Q-2025-28",
+      "topic_id": 53
+    },
+    {
+      "question_id": "Q-2025-28",
+      "topic_id": 52
+    },
+    {
+      "question_id": "Q-2023-05",
+      "topic_id": 8
+    },
+    {
+      "question_id": "Q-2023-05",
+      "topic_id": 6
+    },
+    {
+      "question_id": "Q-2025-01",
+      "topic_id": 1
+    },
+    {
+      "question_id": "Q-2025-01",
+      "topic_id": 3
+    },
+    {
+      "question_id": "Q-2026-27",
+      "topic_id": 50
+    },
+    {
+      "question_id": "Q-2026-27",
+      "topic_id": 51
+    },
+    {
+      "question_id": "Q-2022-07",
+      "topic_id": 12
+    },
+    {
+      "question_id": "Q-2022-07",
+      "topic_id": 10
+    },
+    {
+      "question_id": "Q-2024-03",
+      "topic_id": 5
+    },
+    {
+      "question_id": "Q-2024-03",
+      "topic_id": 3
+    },
+    {
+      "question_id": "Q-2025-29",
+      "topic_id": 55
+    },
+    {
+      "question_id": "Q-2025-29",
+      "topic_id": 54
+    },
+    {
+      "question_id": "Q-2025-02",
+      "topic_id": 2
+    },
+    {
+      "question_id": "Q-2025-02",
+      "topic_id": 1
+    },
+    {
+      "question_id": "Q-2023-06",
+      "topic_id": 11
+    },
+    {
+      "question_id": "Q-2023-06",
+      "topic_id": 10
+    },
+    {
+      "question_id": "Q-2026-28",
+      "topic_id": 53
+    },
+    {
+      "question_id": "Q-2026-28",
+      "topic_id": 52
+    },
+    {
+      "question_id": "Q-2022-08",
+      "topic_id": 14
+    },
+    {
+      "question_id": "Q-2022-08",
+      "topic_id": 13
+    },
+    {
+      "question_id": "Q-2022-08",
+      "topic_id": 11
+    },
+    {
+      "question_id": "Q-2024-04",
+      "topic_id": 4
+    },
+    {
+      "question_id": "Q-2024-04",
+      "topic_id": 1
+    },
+    {
+      "question_id": "Q-2024-04",
+      "topic_id": 3
+    },
+    {
+      "question_id": "Q-2025-30",
+      "topic_id": 56
+    },
+    {
+      "question_id": "Q-2023-07",
+      "topic_id": 12
+    },
+    {
+      "question_id": "Q-2023-07",
+      "topic_id": 10
+    },
+    {
+      "question_id": "Q-2025-03",
+      "topic_id": 5
+    },
+    {
+      "question_id": "Q-2025-03",
+      "topic_id": 3
+    },
+    {
+      "question_id": "Q-2026-29",
+      "topic_id": 55
+    },
+    {
+      "question_id": "Q-2026-29",
+      "topic_id": 54
+    },
+    {
+      "question_id": "Q-2022-09",
+      "topic_id": 16
+    },
+    {
+      "question_id": "Q-2022-09",
+      "topic_id": 15
+    },
+    {
+      "question_id": "Q-2024-05",
+      "topic_id": 8
+    },
+    {
+      "question_id": "Q-2024-05",
+      "topic_id": 6
+    },
+    {
+      "question_id": "Q-2026-01",
+      "topic_id": 1
+    },
+    {
+      "question_id": "Q-2026-01",
+      "topic_id": 3
+    },
+    {
+      "question_id": "Q-2023-08",
+      "topic_id": 14
+    },
+    {
+      "question_id": "Q-2023-08",
+      "topic_id": 13
+    },
+    {
+      "question_id": "Q-2023-08",
+      "topic_id": 11
+    },
+    {
+      "question_id": "Q-2025-04",
+      "topic_id": 4
+    },
+    {
+      "question_id": "Q-2025-04",
+      "topic_id": 1
+    },
+    {
+      "question_id": "Q-2025-04",
+      "topic_id": 3
+    },
+    {
+      "question_id": "Q-2026-30",
+      "topic_id": 56
+    },
+    {
+      "question_id": "Q-2022-10",
+      "topic_id": 23
+    },
+    {
+      "question_id": "Q-2022-10",
+      "topic_id": 18
+    },
+    {
+      "question_id": "Q-2024-06",
+      "topic_id": 11
+    },
+    {
+      "question_id": "Q-2024-06",
+      "topic_id": 10
+    },
+    {
+      "question_id": "Q-2026-02",
+      "topic_id": 2
+    },
+    {
+      "question_id": "Q-2026-02",
+      "topic_id": 1
+    },
+    {
+      "question_id": "Q-2023-09",
+      "topic_id": 16
+    },
+    {
+      "question_id": "Q-2023-09",
+      "topic_id": 15
+    },
+    {
+      "question_id": "Q-2025-05",
+      "topic_id": 8
+    },
+    {
+      "question_id": "Q-2025-05",
+      "topic_id": 6
+    },
+    {
+      "question_id": "Q-2022-11",
+      "topic_id": 24
+    },
+    {
+      "question_id": "Q-2022-11",
+      "topic_id": 25
+    },
+    {
+      "question_id": "Q-2022-11",
+      "topic_id": 26
+    },
+    {
+      "question_id": "Q-2024-07",
+      "topic_id": 12
+    },
+    {
+      "question_id": "Q-2024-07",
+      "topic_id": 10
+    },
+    {
+      "question_id": "Q-2026-03",
+      "topic_id": 5
+    },
+    {
+      "question_id": "Q-2026-03",
+      "topic_id": 3
+    },
+    {
+      "question_id": "Q-2023-10",
+      "topic_id": 23
+    },
+    {
+      "question_id": "Q-2023-10",
+      "topic_id": 18
+    },
+    {
+      "question_id": "Q-2025-06",
+      "topic_id": 11
+    },
+    {
+      "question_id": "Q-2025-06",
+      "topic_id": 10
+    },
+    {
+      "question_id": "Q-2022-12",
+      "topic_id": 27
+    },
+    {
+      "question_id": "Q-2022-12",
+      "topic_id": 30
+    },
+    {
+      "question_id": "Q-2024-08",
+      "topic_id": 14
+    },
+    {
+      "question_id": "Q-2024-08",
+      "topic_id": 13
+    },
+    {
+      "question_id": "Q-2024-08",
+      "topic_id": 11
+    },
+    {
+      "question_id": "Q-2026-04",
+      "topic_id": 4
+    },
+    {
+      "question_id": "Q-2026-04",
+      "topic_id": 1
+    },
+    {
+      "question_id": "Q-2026-04",
+      "topic_id": 3
+    },
+    {
+      "question_id": "Q-2023-11",
+      "topic_id": 24
+    },
+    {
+      "question_id": "Q-2023-11",
+      "topic_id": 25
+    },
+    {
+      "question_id": "Q-2023-11",
+      "topic_id": 26
+    },
+    {
+      "question_id": "Q-2025-07",
+      "topic_id": 12
+    },
+    {
+      "question_id": "Q-2025-07",
+      "topic_id": 10
+    },
+    {
+      "question_id": "Q-2022-13",
+      "topic_id": 28
+    },
+    {
+      "question_id": "Q-2022-13",
+      "topic_id": 29
+    },
+    {
+      "question_id": "Q-2024-09",
+      "topic_id": 16
+    },
+    {
+      "question_id": "Q-2024-09",
+      "topic_id": 15
+    },
+    {
+      "question_id": "Q-2026-05",
+      "topic_id": 8
+    },
+    {
+      "question_id": "Q-2026-05",
+      "topic_id": 6
+    },
+    {
+      "question_id": "Q-2026-14",
+      "topic_id": 31
+    },
+    {
+      "question_id": "Q-2026-14",
+      "topic_id": 24
+    },
+    {
+      "question_id": "Q-2023-12",
+      "topic_id": 27
+    },
+    {
+      "question_id": "Q-2023-12",
+      "topic_id": 30
+    },
+    {
+      "question_id": "Q-2025-08",
+      "topic_id": 14
+    },
+    {
+      "question_id": "Q-2025-08",
+      "topic_id": 13
+    },
+    {
+      "question_id": "Q-2025-08",
+      "topic_id": 11
+    },
+    {
+      "question_id": "Q-2022-14",
+      "topic_id": 31
+    },
+    {
+      "question_id": "Q-2022-14",
+      "topic_id": 24
+    },
+    {
+      "question_id": "Q-2024-10",
+      "topic_id": 23
+    },
+    {
+      "question_id": "Q-2024-10",
+      "topic_id": 18
+    },
+    {
+      "question_id": "Q-2026-06",
+      "topic_id": 11
+    },
+    {
+      "question_id": "Q-2026-06",
+      "topic_id": 10
+    },
+    {
+      "question_id": "Q-2023-13",
+      "topic_id": 28
+    },
+    {
+      "question_id": "Q-2023-13",
+      "topic_id": 29
+    },
+    {
+      "question_id": "Q-2025-09",
+      "topic_id": 16
+    },
+    {
+      "question_id": "Q-2025-09",
+      "topic_id": 15
+    },
+    {
+      "question_id": "Q-2022-15",
+      "topic_id": 28
+    },
+    {
+      "question_id": "Q-2022-15",
+      "topic_id": 26
+    },
+    {
+      "question_id": "Q-2024-11",
+      "topic_id": 24
+    },
+    {
+      "question_id": "Q-2024-11",
+      "topic_id": 25
+    },
+    {
+      "question_id": "Q-2024-11",
+      "topic_id": 26
+    },
+    {
+      "question_id": "Q-2026-07",
+      "topic_id": 12
+    },
+    {
+      "question_id": "Q-2026-07",
+      "topic_id": 10
+    },
+    {
+      "question_id": "Q-2023-14",
+      "topic_id": 31
+    },
+    {
+      "question_id": "Q-2023-14",
+      "topic_id": 24
+    },
+    {
+      "question_id": "Q-2025-10",
+      "topic_id": 23
+    },
+    {
+      "question_id": "Q-2025-10",
+      "topic_id": 18
+    },
+    {
+      "question_id": "Q-2022-16",
+      "topic_id": 32
+    },
+    {
+      "question_id": "Q-2022-16",
+      "topic_id": 33
+    },
+    {
+      "question_id": "Q-2024-12",
+      "topic_id": 27
+    },
+    {
+      "question_id": "Q-2024-12",
+      "topic_id": 30
+    },
+    {
+      "question_id": "Q-2026-08",
+      "topic_id": 14
+    },
+    {
+      "question_id": "Q-2026-08",
+      "topic_id": 13
+    },
+    {
+      "question_id": "Q-2026-08",
+      "topic_id": 11
+    },
+    {
+      "question_id": "Q-2023-15",
+      "topic_id": 28
+    },
+    {
+      "question_id": "Q-2023-15",
+      "topic_id": 26
+    },
+    {
+      "question_id": "Q-2025-11",
+      "topic_id": 24
+    },
+    {
+      "question_id": "Q-2025-11",
+      "topic_id": 25
+    },
+    {
+      "question_id": "Q-2025-11",
+      "topic_id": 26
+    },
+    {
+      "question_id": "Q-2022-17",
+      "topic_id": 34
+    },
+    {
+      "question_id": "Q-2022-17",
+      "topic_id": 35
+    },
+    {
+      "question_id": "Q-2024-13",
+      "topic_id": 28
+    },
+    {
+      "question_id": "Q-2024-13",
+      "topic_id": 29
+    },
+    {
+      "question_id": "Q-2026-09",
+      "topic_id": 16
+    },
+    {
+      "question_id": "Q-2026-09",
+      "topic_id": 15
+    },
+    {
+      "question_id": "Q-2023-16",
+      "topic_id": 32
+    },
+    {
+      "question_id": "Q-2023-16",
+      "topic_id": 33
+    },
+    {
+      "question_id": "Q-2025-12",
+      "topic_id": 27
+    },
+    {
+      "question_id": "Q-2025-12",
+      "topic_id": 30
+    },
+    {
+      "question_id": "Q-2022-18",
+      "topic_id": 36
+    },
+    {
+      "question_id": "Q-2022-18",
+      "topic_id": 37
+    },
+    {
+      "question_id": "Q-2024-14",
+      "topic_id": 31
+    },
+    {
+      "question_id": "Q-2024-14",
+      "topic_id": 24
+    },
+    {
+      "question_id": "Q-2026-10",
+      "topic_id": 23
+    },
+    {
+      "question_id": "Q-2026-10",
+      "topic_id": 18
+    },
+    {
+      "question_id": "Q-2023-17",
+      "topic_id": 34
+    },
+    {
+      "question_id": "Q-2023-17",
+      "topic_id": 35
+    },
+    {
+      "question_id": "Q-2025-13",
+      "topic_id": 28
+    },
+    {
+      "question_id": "Q-2025-13",
+      "topic_id": 29
+    },
+    {
+      "question_id": "Q-2022-19",
+      "topic_id": 38
+    },
+    {
+      "question_id": "Q-2022-19",
+      "topic_id": 39
+    },
+    {
+      "question_id": "Q-2024-15",
+      "topic_id": 28
+    },
+    {
+      "question_id": "Q-2024-15",
+      "topic_id": 26
+    },
+    {
+      "question_id": "Q-2026-11",
+      "topic_id": 24
+    },
+    {
+      "question_id": "Q-2026-11",
+      "topic_id": 25
+    },
+    {
+      "question_id": "Q-2026-11",
+      "topic_id": 26
+    },
+    {
+      "question_id": "Q-2023-18",
+      "topic_id": 36
+    },
+    {
+      "question_id": "Q-2023-18",
+      "topic_id": 37
+    },
+    {
+      "question_id": "Q-2025-14",
+      "topic_id": 31
+    },
+    {
+      "question_id": "Q-2025-14",
+      "topic_id": 24
+    },
+    {
+      "question_id": "Q-2022-20",
+      "topic_id": 40
+    },
+    {
+      "question_id": "Q-2022-20",
+      "topic_id": 37
+    },
+    {
+      "question_id": "Q-2024-16",
+      "topic_id": 32
+    },
+    {
+      "question_id": "Q-2024-16",
+      "topic_id": 33
+    },
+    {
+      "question_id": "Q-2026-12",
+      "topic_id": 27
+    },
+    {
+      "question_id": "Q-2026-12",
+      "topic_id": 30
+    },
+    {
+      "question_id": "Q-2023-19",
+      "topic_id": 38
+    },
+    {
+      "question_id": "Q-2023-19",
+      "topic_id": 39
+    },
+    {
+      "question_id": "Q-2025-15",
+      "topic_id": 28
+    },
+    {
+      "question_id": "Q-2025-15",
+      "topic_id": 26
+    },
+    {
+      "question_id": "Q-2022-21",
+      "topic_id": 41
+    },
+    {
+      "question_id": "Q-2022-21",
+      "topic_id": 42
+    },
+    {
+      "question_id": "Q-2024-17",
+      "topic_id": 34
+    },
+    {
+      "question_id": "Q-2024-17",
+      "topic_id": 35
+    },
+    {
+      "question_id": "Q-2026-13",
+      "topic_id": 28
+    },
+    {
+      "question_id": "Q-2026-13",
+      "topic_id": 29
+    },
+    {
+      "question_id": "Q-2024-18",
+      "topic_id": 36
+    },
+    {
+      "question_id": "Q-2024-18",
+      "topic_id": 37
+    }
+  ],
+  "similar_questions": [
+    {
+      "id": 1,
+      "question_id": "Q-2022-01",
+      "similar_question_id": "Q-2023-01",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 2,
+      "question_id": "Q-2022-01",
+      "similar_question_id": "Q-2024-01",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 3,
+      "question_id": "Q-2022-01",
+      "similar_question_id": "Q-2025-01",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 4,
+      "question_id": "Q-2022-01",
+      "similar_question_id": "Q-2026-01",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 5,
+      "question_id": "Q-2022-02",
+      "similar_question_id": "Q-2023-02",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 6,
+      "question_id": "Q-2022-02",
+      "similar_question_id": "Q-2024-02",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 7,
+      "question_id": "Q-2022-02",
+      "similar_question_id": "Q-2025-02",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 8,
+      "question_id": "Q-2022-02",
+      "similar_question_id": "Q-2026-02",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 9,
+      "question_id": "Q-2022-03",
+      "similar_question_id": "Q-2023-03",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 10,
+      "question_id": "Q-2022-03",
+      "similar_question_id": "Q-2024-03",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 11,
+      "question_id": "Q-2022-03",
+      "similar_question_id": "Q-2025-03",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 12,
+      "question_id": "Q-2022-03",
+      "similar_question_id": "Q-2026-03",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 13,
+      "question_id": "Q-2022-04",
+      "similar_question_id": "Q-2023-04",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 14,
+      "question_id": "Q-2022-04",
+      "similar_question_id": "Q-2025-04",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 15,
+      "question_id": "Q-2022-04",
+      "similar_question_id": "Q-2026-04",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 16,
+      "question_id": "Q-2022-05",
+      "similar_question_id": "Q-2023-05",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 17,
+      "question_id": "Q-2022-05",
+      "similar_question_id": "Q-2024-05",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 18,
+      "question_id": "Q-2022-05",
+      "similar_question_id": "Q-2025-05",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 19,
+      "question_id": "Q-2022-06",
+      "similar_question_id": "Q-2023-06",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 20,
+      "question_id": "Q-2022-06",
+      "similar_question_id": "Q-2024-06",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 21,
+      "question_id": "Q-2022-06",
+      "similar_question_id": "Q-2025-06",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 22,
+      "question_id": "Q-2022-06",
+      "similar_question_id": "Q-2026-06",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 23,
+      "question_id": "Q-2022-07",
+      "similar_question_id": "Q-2023-07",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 24,
+      "question_id": "Q-2022-07",
+      "similar_question_id": "Q-2024-07",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 25,
+      "question_id": "Q-2022-07",
+      "similar_question_id": "Q-2026-07",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 26,
+      "question_id": "Q-2022-08",
+      "similar_question_id": "Q-2023-08",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 27,
+      "question_id": "Q-2022-08",
+      "similar_question_id": "Q-2024-08",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 28,
+      "question_id": "Q-2022-08",
+      "similar_question_id": "Q-2025-08",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 29,
+      "question_id": "Q-2022-08",
+      "similar_question_id": "Q-2026-08",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 30,
+      "question_id": "Q-2022-09",
+      "similar_question_id": "Q-2023-09",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 31,
+      "question_id": "Q-2022-09",
+      "similar_question_id": "Q-2024-09",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 32,
+      "question_id": "Q-2022-09",
+      "similar_question_id": "Q-2025-09",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 33,
+      "question_id": "Q-2022-09",
+      "similar_question_id": "Q-2026-09",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 34,
+      "question_id": "Q-2022-10",
+      "similar_question_id": "Q-2024-10",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 35,
+      "question_id": "Q-2022-10",
+      "similar_question_id": "Q-2025-10",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 36,
+      "question_id": "Q-2022-10",
+      "similar_question_id": "Q-2026-10",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 37,
+      "question_id": "Q-2022-11",
+      "similar_question_id": "Q-2023-11",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 38,
+      "question_id": "Q-2022-11",
+      "similar_question_id": "Q-2024-11",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 39,
+      "question_id": "Q-2022-11",
+      "similar_question_id": "Q-2025-11",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 40,
+      "question_id": "Q-2022-11",
+      "similar_question_id": "Q-2026-11",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 41,
+      "question_id": "Q-2022-12",
+      "similar_question_id": "Q-2023-12",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 42,
+      "question_id": "Q-2022-12",
+      "similar_question_id": "Q-2024-12",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 43,
+      "question_id": "Q-2022-12",
+      "similar_question_id": "Q-2026-12",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 44,
+      "question_id": "Q-2022-13",
+      "similar_question_id": "Q-2023-13",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 45,
+      "question_id": "Q-2022-13",
+      "similar_question_id": "Q-2024-13",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 46,
+      "question_id": "Q-2022-13",
+      "similar_question_id": "Q-2025-13",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 47,
+      "question_id": "Q-2022-13",
+      "similar_question_id": "Q-2026-13",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 48,
+      "question_id": "Q-2022-14",
+      "similar_question_id": "Q-2023-14",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 49,
+      "question_id": "Q-2022-14",
+      "similar_question_id": "Q-2024-14",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 50,
+      "question_id": "Q-2022-14",
+      "similar_question_id": "Q-2025-14",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 51,
+      "question_id": "Q-2022-14",
+      "similar_question_id": "Q-2026-14",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 52,
+      "question_id": "Q-2022-15",
+      "similar_question_id": "Q-2023-15",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 53,
+      "question_id": "Q-2022-15",
+      "similar_question_id": "Q-2024-15",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 54,
+      "question_id": "Q-2022-15",
+      "similar_question_id": "Q-2025-15",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 55,
+      "question_id": "Q-2022-15",
+      "similar_question_id": "Q-2026-15",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 56,
+      "question_id": "Q-2022-16",
+      "similar_question_id": "Q-2023-16",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 57,
+      "question_id": "Q-2022-16",
+      "similar_question_id": "Q-2024-16",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 58,
+      "question_id": "Q-2022-16",
+      "similar_question_id": "Q-2025-16",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 59,
+      "question_id": "Q-2022-16",
+      "similar_question_id": "Q-2026-16",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 60,
+      "question_id": "Q-2022-17",
+      "similar_question_id": "Q-2023-17",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 61,
+      "question_id": "Q-2022-17",
+      "similar_question_id": "Q-2024-17",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 62,
+      "question_id": "Q-2022-17",
+      "similar_question_id": "Q-2025-17",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 63,
+      "question_id": "Q-2022-17",
+      "similar_question_id": "Q-2026-17",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 64,
+      "question_id": "Q-2022-18",
+      "similar_question_id": "Q-2023-18",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 65,
+      "question_id": "Q-2022-18",
+      "similar_question_id": "Q-2024-18",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 66,
+      "question_id": "Q-2022-18",
+      "similar_question_id": "Q-2025-18",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 67,
+      "question_id": "Q-2022-18",
+      "similar_question_id": "Q-2026-18",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 68,
+      "question_id": "Q-2022-19",
+      "similar_question_id": "Q-2023-19",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 69,
+      "question_id": "Q-2022-19",
+      "similar_question_id": "Q-2024-19",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 70,
+      "question_id": "Q-2022-19",
+      "similar_question_id": "Q-2025-19",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 71,
+      "question_id": "Q-2022-19",
+      "similar_question_id": "Q-2026-19",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 72,
+      "question_id": "Q-2022-20",
+      "similar_question_id": "Q-2023-20",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 73,
+      "question_id": "Q-2022-20",
+      "similar_question_id": "Q-2024-20",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 74,
+      "question_id": "Q-2022-20",
+      "similar_question_id": "Q-2025-20",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 75,
+      "question_id": "Q-2022-20",
+      "similar_question_id": "Q-2026-20",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 76,
+      "question_id": "Q-2022-21",
+      "similar_question_id": "Q-2023-21",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 77,
+      "question_id": "Q-2022-21",
+      "similar_question_id": "Q-2024-21",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 78,
+      "question_id": "Q-2022-21",
+      "similar_question_id": "Q-2025-21",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 79,
+      "question_id": "Q-2022-21",
+      "similar_question_id": "Q-2026-21",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 80,
+      "question_id": "Q-2022-22",
+      "similar_question_id": "Q-2023-22",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 81,
+      "question_id": "Q-2022-22",
+      "similar_question_id": "Q-2024-22",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 82,
+      "question_id": "Q-2022-22",
+      "similar_question_id": "Q-2025-22",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 83,
+      "question_id": "Q-2022-22",
+      "similar_question_id": "Q-2026-22",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 84,
+      "question_id": "Q-2022-23",
+      "similar_question_id": "Q-2023-23",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 85,
+      "question_id": "Q-2022-23",
+      "similar_question_id": "Q-2024-23",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 86,
+      "question_id": "Q-2022-23",
+      "similar_question_id": "Q-2025-23",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 87,
+      "question_id": "Q-2022-23",
+      "similar_question_id": "Q-2026-23",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 88,
+      "question_id": "Q-2022-24",
+      "similar_question_id": "Q-2023-24",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 89,
+      "question_id": "Q-2022-24",
+      "similar_question_id": "Q-2024-24",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 90,
+      "question_id": "Q-2022-24",
+      "similar_question_id": "Q-2025-24",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 91,
+      "question_id": "Q-2022-24",
+      "similar_question_id": "Q-2026-24",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 92,
+      "question_id": "Q-2022-25",
+      "similar_question_id": "Q-2023-25",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 93,
+      "question_id": "Q-2022-25",
+      "similar_question_id": "Q-2024-25",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 94,
+      "question_id": "Q-2022-25",
+      "similar_question_id": "Q-2025-25",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 95,
+      "question_id": "Q-2022-25",
+      "similar_question_id": "Q-2026-25",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 96,
+      "question_id": "Q-2022-26",
+      "similar_question_id": "Q-2023-26",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 97,
+      "question_id": "Q-2022-26",
+      "similar_question_id": "Q-2024-26",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 98,
+      "question_id": "Q-2022-26",
+      "similar_question_id": "Q-2025-26",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 99,
+      "question_id": "Q-2022-26",
+      "similar_question_id": "Q-2026-26",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 100,
+      "question_id": "Q-2022-27",
+      "similar_question_id": "Q-2023-27",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 101,
+      "question_id": "Q-2022-27",
+      "similar_question_id": "Q-2024-27",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 102,
+      "question_id": "Q-2022-27",
+      "similar_question_id": "Q-2025-27",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 103,
+      "question_id": "Q-2022-27",
+      "similar_question_id": "Q-2026-27",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 104,
+      "question_id": "Q-2022-28",
+      "similar_question_id": "Q-2023-28",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 105,
+      "question_id": "Q-2022-28",
+      "similar_question_id": "Q-2024-28",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 106,
+      "question_id": "Q-2022-28",
+      "similar_question_id": "Q-2025-28",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 107,
+      "question_id": "Q-2022-28",
+      "similar_question_id": "Q-2026-28",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 108,
+      "question_id": "Q-2022-29",
+      "similar_question_id": "Q-2023-29",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 109,
+      "question_id": "Q-2022-29",
+      "similar_question_id": "Q-2024-29",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 110,
+      "question_id": "Q-2022-29",
+      "similar_question_id": "Q-2025-29",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 111,
+      "question_id": "Q-2022-29",
+      "similar_question_id": "Q-2026-29",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 112,
+      "question_id": "Q-2022-30",
+      "similar_question_id": "Q-2023-30",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 113,
+      "question_id": "Q-2022-30",
+      "similar_question_id": "Q-2024-30",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 114,
+      "question_id": "Q-2022-30",
+      "similar_question_id": "Q-2025-30",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 115,
+      "question_id": "Q-2022-30",
+      "similar_question_id": "Q-2026-30",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 116,
+      "question_id": "Q-2023-01",
+      "similar_question_id": "Q-2024-01",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 117,
+      "question_id": "Q-2023-01",
+      "similar_question_id": "Q-2025-01",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 118,
+      "question_id": "Q-2023-01",
+      "similar_question_id": "Q-2026-01",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 119,
+      "question_id": "Q-2023-02",
+      "similar_question_id": "Q-2024-02",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 120,
+      "question_id": "Q-2023-02",
+      "similar_question_id": "Q-2025-02",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 121,
+      "question_id": "Q-2023-02",
+      "similar_question_id": "Q-2026-02",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 122,
+      "question_id": "Q-2023-03",
+      "similar_question_id": "Q-2024-03",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 123,
+      "question_id": "Q-2023-03",
+      "similar_question_id": "Q-2025-03",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 124,
+      "question_id": "Q-2023-03",
+      "similar_question_id": "Q-2026-03",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 125,
+      "question_id": "Q-2023-04",
+      "similar_question_id": "Q-2025-04",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 126,
+      "question_id": "Q-2023-04",
+      "similar_question_id": "Q-2026-04",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 127,
+      "question_id": "Q-2023-05",
+      "similar_question_id": "Q-2024-05",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 128,
+      "question_id": "Q-2023-05",
+      "similar_question_id": "Q-2025-05",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 129,
+      "question_id": "Q-2023-06",
+      "similar_question_id": "Q-2024-06",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 130,
+      "question_id": "Q-2023-06",
+      "similar_question_id": "Q-2025-06",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 131,
+      "question_id": "Q-2023-06",
+      "similar_question_id": "Q-2026-06",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 132,
+      "question_id": "Q-2023-07",
+      "similar_question_id": "Q-2024-07",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 133,
+      "question_id": "Q-2023-07",
+      "similar_question_id": "Q-2026-07",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 134,
+      "question_id": "Q-2023-08",
+      "similar_question_id": "Q-2024-08",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 135,
+      "question_id": "Q-2023-08",
+      "similar_question_id": "Q-2025-08",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 136,
+      "question_id": "Q-2023-08",
+      "similar_question_id": "Q-2026-08",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 137,
+      "question_id": "Q-2023-09",
+      "similar_question_id": "Q-2024-09",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 138,
+      "question_id": "Q-2023-09",
+      "similar_question_id": "Q-2025-09",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 139,
+      "question_id": "Q-2023-09",
+      "similar_question_id": "Q-2026-09",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 140,
+      "question_id": "Q-2023-11",
+      "similar_question_id": "Q-2024-11",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 141,
+      "question_id": "Q-2023-11",
+      "similar_question_id": "Q-2025-11",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 142,
+      "question_id": "Q-2023-11",
+      "similar_question_id": "Q-2026-11",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 143,
+      "question_id": "Q-2023-12",
+      "similar_question_id": "Q-2024-12",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 144,
+      "question_id": "Q-2023-12",
+      "similar_question_id": "Q-2026-12",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 145,
+      "question_id": "Q-2023-13",
+      "similar_question_id": "Q-2024-13",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 146,
+      "question_id": "Q-2023-13",
+      "similar_question_id": "Q-2025-13",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 147,
+      "question_id": "Q-2023-13",
+      "similar_question_id": "Q-2026-13",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 148,
+      "question_id": "Q-2023-14",
+      "similar_question_id": "Q-2024-14",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 149,
+      "question_id": "Q-2023-14",
+      "similar_question_id": "Q-2025-14",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 150,
+      "question_id": "Q-2023-14",
+      "similar_question_id": "Q-2026-14",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 151,
+      "question_id": "Q-2023-15",
+      "similar_question_id": "Q-2024-15",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 152,
+      "question_id": "Q-2023-15",
+      "similar_question_id": "Q-2025-15",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 153,
+      "question_id": "Q-2023-15",
+      "similar_question_id": "Q-2026-15",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 154,
+      "question_id": "Q-2023-16",
+      "similar_question_id": "Q-2024-16",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 155,
+      "question_id": "Q-2023-16",
+      "similar_question_id": "Q-2025-16",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 156,
+      "question_id": "Q-2023-16",
+      "similar_question_id": "Q-2026-16",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 157,
+      "question_id": "Q-2023-17",
+      "similar_question_id": "Q-2024-17",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 158,
+      "question_id": "Q-2023-17",
+      "similar_question_id": "Q-2025-17",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 159,
+      "question_id": "Q-2023-17",
+      "similar_question_id": "Q-2026-17",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 160,
+      "question_id": "Q-2023-18",
+      "similar_question_id": "Q-2024-18",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 161,
+      "question_id": "Q-2023-18",
+      "similar_question_id": "Q-2025-18",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 162,
+      "question_id": "Q-2023-18",
+      "similar_question_id": "Q-2026-18",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 163,
+      "question_id": "Q-2023-19",
+      "similar_question_id": "Q-2024-19",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 164,
+      "question_id": "Q-2023-19",
+      "similar_question_id": "Q-2025-19",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 165,
+      "question_id": "Q-2023-19",
+      "similar_question_id": "Q-2026-19",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 166,
+      "question_id": "Q-2023-20",
+      "similar_question_id": "Q-2024-20",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 167,
+      "question_id": "Q-2023-20",
+      "similar_question_id": "Q-2025-20",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 168,
+      "question_id": "Q-2023-20",
+      "similar_question_id": "Q-2026-20",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 169,
+      "question_id": "Q-2023-21",
+      "similar_question_id": "Q-2024-21",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 170,
+      "question_id": "Q-2023-21",
+      "similar_question_id": "Q-2025-21",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 171,
+      "question_id": "Q-2023-21",
+      "similar_question_id": "Q-2026-21",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 172,
+      "question_id": "Q-2023-22",
+      "similar_question_id": "Q-2024-22",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 173,
+      "question_id": "Q-2023-22",
+      "similar_question_id": "Q-2025-22",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 174,
+      "question_id": "Q-2023-22",
+      "similar_question_id": "Q-2026-22",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 175,
+      "question_id": "Q-2023-23",
+      "similar_question_id": "Q-2024-23",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 176,
+      "question_id": "Q-2023-23",
+      "similar_question_id": "Q-2025-23",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 177,
+      "question_id": "Q-2023-23",
+      "similar_question_id": "Q-2026-23",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 178,
+      "question_id": "Q-2023-24",
+      "similar_question_id": "Q-2024-24",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 179,
+      "question_id": "Q-2023-24",
+      "similar_question_id": "Q-2025-24",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 180,
+      "question_id": "Q-2023-24",
+      "similar_question_id": "Q-2026-24",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 181,
+      "question_id": "Q-2023-25",
+      "similar_question_id": "Q-2024-25",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 182,
+      "question_id": "Q-2023-25",
+      "similar_question_id": "Q-2025-25",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 183,
+      "question_id": "Q-2023-25",
+      "similar_question_id": "Q-2026-25",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 184,
+      "question_id": "Q-2023-26",
+      "similar_question_id": "Q-2024-26",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 185,
+      "question_id": "Q-2023-26",
+      "similar_question_id": "Q-2025-26",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 186,
+      "question_id": "Q-2023-26",
+      "similar_question_id": "Q-2026-26",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 187,
+      "question_id": "Q-2023-27",
+      "similar_question_id": "Q-2024-27",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 188,
+      "question_id": "Q-2023-27",
+      "similar_question_id": "Q-2025-27",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 189,
+      "question_id": "Q-2023-27",
+      "similar_question_id": "Q-2026-27",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 190,
+      "question_id": "Q-2023-28",
+      "similar_question_id": "Q-2024-28",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 191,
+      "question_id": "Q-2023-28",
+      "similar_question_id": "Q-2025-28",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 192,
+      "question_id": "Q-2023-28",
+      "similar_question_id": "Q-2026-28",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 193,
+      "question_id": "Q-2023-29",
+      "similar_question_id": "Q-2024-29",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 194,
+      "question_id": "Q-2023-29",
+      "similar_question_id": "Q-2025-29",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 195,
+      "question_id": "Q-2023-29",
+      "similar_question_id": "Q-2026-29",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 196,
+      "question_id": "Q-2023-30",
+      "similar_question_id": "Q-2024-30",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 197,
+      "question_id": "Q-2023-30",
+      "similar_question_id": "Q-2025-30",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 198,
+      "question_id": "Q-2023-30",
+      "similar_question_id": "Q-2026-30",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 199,
+      "question_id": "Q-2024-01",
+      "similar_question_id": "Q-2025-01",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 200,
+      "question_id": "Q-2024-01",
+      "similar_question_id": "Q-2026-01",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 201,
+      "question_id": "Q-2024-02",
+      "similar_question_id": "Q-2025-02",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 202,
+      "question_id": "Q-2024-02",
+      "similar_question_id": "Q-2026-02",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 203,
+      "question_id": "Q-2024-03",
+      "similar_question_id": "Q-2025-03",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 204,
+      "question_id": "Q-2024-03",
+      "similar_question_id": "Q-2026-03",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 205,
+      "question_id": "Q-2024-05",
+      "similar_question_id": "Q-2025-05",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 206,
+      "question_id": "Q-2024-06",
+      "similar_question_id": "Q-2025-06",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 207,
+      "question_id": "Q-2024-06",
+      "similar_question_id": "Q-2026-06",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 208,
+      "question_id": "Q-2024-07",
+      "similar_question_id": "Q-2026-07",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 209,
+      "question_id": "Q-2024-08",
+      "similar_question_id": "Q-2025-08",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 210,
+      "question_id": "Q-2024-08",
+      "similar_question_id": "Q-2026-08",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 211,
+      "question_id": "Q-2024-09",
+      "similar_question_id": "Q-2025-09",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 212,
+      "question_id": "Q-2024-09",
+      "similar_question_id": "Q-2026-09",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 213,
+      "question_id": "Q-2024-10",
+      "similar_question_id": "Q-2025-10",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 214,
+      "question_id": "Q-2024-10",
+      "similar_question_id": "Q-2026-10",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 215,
+      "question_id": "Q-2024-11",
+      "similar_question_id": "Q-2025-11",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 216,
+      "question_id": "Q-2024-11",
+      "similar_question_id": "Q-2026-11",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 217,
+      "question_id": "Q-2024-12",
+      "similar_question_id": "Q-2026-12",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 218,
+      "question_id": "Q-2024-13",
+      "similar_question_id": "Q-2025-13",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 219,
+      "question_id": "Q-2024-13",
+      "similar_question_id": "Q-2026-13",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 220,
+      "question_id": "Q-2024-14",
+      "similar_question_id": "Q-2025-14",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 221,
+      "question_id": "Q-2024-14",
+      "similar_question_id": "Q-2026-14",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 222,
+      "question_id": "Q-2024-15",
+      "similar_question_id": "Q-2025-15",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 223,
+      "question_id": "Q-2024-15",
+      "similar_question_id": "Q-2026-15",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 224,
+      "question_id": "Q-2024-16",
+      "similar_question_id": "Q-2025-16",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 225,
+      "question_id": "Q-2024-16",
+      "similar_question_id": "Q-2026-16",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 226,
+      "question_id": "Q-2024-17",
+      "similar_question_id": "Q-2025-17",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 227,
+      "question_id": "Q-2024-17",
+      "similar_question_id": "Q-2026-17",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 228,
+      "question_id": "Q-2024-18",
+      "similar_question_id": "Q-2025-18",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 229,
+      "question_id": "Q-2024-18",
+      "similar_question_id": "Q-2026-18",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 230,
+      "question_id": "Q-2024-19",
+      "similar_question_id": "Q-2025-19",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 231,
+      "question_id": "Q-2024-19",
+      "similar_question_id": "Q-2026-19",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 232,
+      "question_id": "Q-2024-20",
+      "similar_question_id": "Q-2025-20",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 233,
+      "question_id": "Q-2024-20",
+      "similar_question_id": "Q-2026-20",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 234,
+      "question_id": "Q-2024-21",
+      "similar_question_id": "Q-2025-21",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 235,
+      "question_id": "Q-2024-21",
+      "similar_question_id": "Q-2026-21",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 236,
+      "question_id": "Q-2024-22",
+      "similar_question_id": "Q-2025-22",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 237,
+      "question_id": "Q-2024-22",
+      "similar_question_id": "Q-2026-22",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 238,
+      "question_id": "Q-2024-23",
+      "similar_question_id": "Q-2025-23",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 239,
+      "question_id": "Q-2024-23",
+      "similar_question_id": "Q-2026-23",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 240,
+      "question_id": "Q-2024-24",
+      "similar_question_id": "Q-2025-24",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 241,
+      "question_id": "Q-2024-24",
+      "similar_question_id": "Q-2026-24",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 242,
+      "question_id": "Q-2024-25",
+      "similar_question_id": "Q-2025-25",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 243,
+      "question_id": "Q-2024-25",
+      "similar_question_id": "Q-2026-25",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 244,
+      "question_id": "Q-2024-26",
+      "similar_question_id": "Q-2025-26",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 245,
+      "question_id": "Q-2024-26",
+      "similar_question_id": "Q-2026-26",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 246,
+      "question_id": "Q-2024-27",
+      "similar_question_id": "Q-2025-27",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 247,
+      "question_id": "Q-2024-27",
+      "similar_question_id": "Q-2026-27",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 248,
+      "question_id": "Q-2024-28",
+      "similar_question_id": "Q-2025-28",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 249,
+      "question_id": "Q-2024-28",
+      "similar_question_id": "Q-2026-28",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 250,
+      "question_id": "Q-2024-29",
+      "similar_question_id": "Q-2025-29",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 251,
+      "question_id": "Q-2024-29",
+      "similar_question_id": "Q-2026-29",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 252,
+      "question_id": "Q-2024-30",
+      "similar_question_id": "Q-2025-30",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 253,
+      "question_id": "Q-2024-30",
+      "similar_question_id": "Q-2026-30",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 254,
+      "question_id": "Q-2025-01",
+      "similar_question_id": "Q-2026-01",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 255,
+      "question_id": "Q-2025-02",
+      "similar_question_id": "Q-2026-02",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 256,
+      "question_id": "Q-2025-03",
+      "similar_question_id": "Q-2026-03",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 257,
+      "question_id": "Q-2025-04",
+      "similar_question_id": "Q-2026-04",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 258,
+      "question_id": "Q-2025-06",
+      "similar_question_id": "Q-2026-06",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 259,
+      "question_id": "Q-2025-08",
+      "similar_question_id": "Q-2026-08",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 260,
+      "question_id": "Q-2025-09",
+      "similar_question_id": "Q-2026-09",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 261,
+      "question_id": "Q-2025-10",
+      "similar_question_id": "Q-2026-10",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 262,
+      "question_id": "Q-2025-11",
+      "similar_question_id": "Q-2026-11",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 263,
+      "question_id": "Q-2025-13",
+      "similar_question_id": "Q-2026-13",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 264,
+      "question_id": "Q-2025-14",
+      "similar_question_id": "Q-2026-14",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 265,
+      "question_id": "Q-2025-15",
+      "similar_question_id": "Q-2026-15",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 266,
+      "question_id": "Q-2025-16",
+      "similar_question_id": "Q-2026-16",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 267,
+      "question_id": "Q-2025-17",
+      "similar_question_id": "Q-2026-17",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 268,
+      "question_id": "Q-2025-18",
+      "similar_question_id": "Q-2026-18",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 269,
+      "question_id": "Q-2025-19",
+      "similar_question_id": "Q-2026-19",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 270,
+      "question_id": "Q-2025-20",
+      "similar_question_id": "Q-2026-20",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 271,
+      "question_id": "Q-2025-21",
+      "similar_question_id": "Q-2026-21",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 272,
+      "question_id": "Q-2025-22",
+      "similar_question_id": "Q-2026-22",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 273,
+      "question_id": "Q-2025-23",
+      "similar_question_id": "Q-2026-23",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 274,
+      "question_id": "Q-2025-24",
+      "similar_question_id": "Q-2026-24",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 275,
+      "question_id": "Q-2025-25",
+      "similar_question_id": "Q-2026-25",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 276,
+      "question_id": "Q-2025-26",
+      "similar_question_id": "Q-2026-26",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 277,
+      "question_id": "Q-2025-27",
+      "similar_question_id": "Q-2026-27",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 278,
+      "question_id": "Q-2025-28",
+      "similar_question_id": "Q-2026-28",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 279,
+      "question_id": "Q-2025-29",
+      "similar_question_id": "Q-2026-29",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 280,
+      "question_id": "Q-2025-30",
+      "similar_question_id": "Q-2026-30",
+      "similarity_score": 1.0,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 281,
+      "question_id": "Q-2022-04",
+      "similar_question_id": "Q-2024-04",
+      "similarity_score": 0.963,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 282,
+      "question_id": "Q-2023-04",
+      "similar_question_id": "Q-2024-04",
+      "similarity_score": 0.963,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 283,
+      "question_id": "Q-2024-04",
+      "similar_question_id": "Q-2025-04",
+      "similarity_score": 0.963,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 284,
+      "question_id": "Q-2024-04",
+      "similar_question_id": "Q-2026-04",
+      "similarity_score": 0.963,
+      "similarity_type": "Exact Match"
+    },
+    {
+      "id": 285,
+      "question_id": "Q-2022-07",
+      "similar_question_id": "Q-2025-07",
+      "similarity_score": 0.838,
+      "similarity_type": "High Similarity"
+    },
+    {
+      "id": 286,
+      "question_id": "Q-2023-07",
+      "similar_question_id": "Q-2025-07",
+      "similarity_score": 0.838,
+      "similarity_type": "High Similarity"
+    },
+    {
+      "id": 287,
+      "question_id": "Q-2024-07",
+      "similar_question_id": "Q-2025-07",
+      "similarity_score": 0.838,
+      "similarity_type": "High Similarity"
+    },
+    {
+      "id": 288,
+      "question_id": "Q-2025-07",
+      "similar_question_id": "Q-2026-07",
+      "similarity_score": 0.838,
+      "similarity_type": "High Similarity"
+    },
+    {
+      "id": 289,
+      "question_id": "Q-2022-10",
+      "similar_question_id": "Q-2023-10",
+      "similarity_score": 0.762,
+      "similarity_type": "Moderate Rewording"
+    },
+    {
+      "id": 290,
+      "question_id": "Q-2023-10",
+      "similar_question_id": "Q-2024-10",
+      "similarity_score": 0.762,
+      "similarity_type": "Moderate Rewording"
+    },
+    {
+      "id": 291,
+      "question_id": "Q-2023-10",
+      "similar_question_id": "Q-2025-10",
+      "similarity_score": 0.762,
+      "similarity_type": "Moderate Rewording"
+    },
+    {
+      "id": 292,
+      "question_id": "Q-2023-10",
+      "similar_question_id": "Q-2026-10",
+      "similarity_score": 0.762,
+      "similarity_type": "Moderate Rewording"
+    }
+  ]
+}

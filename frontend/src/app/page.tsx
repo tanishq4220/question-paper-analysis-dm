@@ -54,7 +54,7 @@ export default function LandingPage() {
                 </span>
               </div>
               <p className="text-[11px] text-slate-500 font-mono">
-                Discrete Mathematics Framework • Units I, II, III
+                Discrete Mathematics Framework • Units 1 to 6 (Complete Syllabus)
               </p>
             </div>
           </div>
@@ -120,7 +120,7 @@ export default function LandingPage() {
                 className="px-6 py-3 bg-white hover:bg-slate-50 text-slate-800 border border-slate-300 text-sm font-bold rounded-lg shadow-xs flex items-center gap-2 transition-all hover:-translate-y-0.5 cursor-pointer"
               >
                 <Sparkles className="w-4 h-4 text-amber-500" />
-                <span>{loadingDemo ? "Preparing Demo Data..." : "View Demo (5 Papers, 125 Questions)"}</span>
+                <span>{loadingDemo ? "Preparing Demo Data..." : "Explore 5 Past Papers (150 Questions)"}</span>
               </button>
             </div>
 
