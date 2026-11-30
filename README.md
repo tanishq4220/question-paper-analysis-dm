@@ -3,10 +3,19 @@
 > **College Discrete Mathematics Course Project (Units 1 to 6 Complete)**  
 > An academic analytics web application mapping past university examination papers to pure Discrete Mathematical structures.
 
+[![Live on Vercel](https://img.shields.io/badge/Vercel-Live_Demo-black?style=flat&logo=vercel)](https://question-paper-analysis-dm.vercel.app)
 [![Next.js](https://img.shields.io/badge/Next.js-15-black?style=flat&logo=next.js)](https://nextjs.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?style=flat&logo=fastapi)](https://fastapi.tiangolo.com/)
 [![Python](https://img.shields.io/badge/Python-3.15-3776AB?style=flat&logo=python)](https://python.org)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-CSS-38B2AC?style=flat&logo=tailwind-css)](https://tailwindcss.com/)
+
+---
+
+## 🌐 Official Live Links
+- **Vercel Production App:** [https://question-paper-analysis-dm.vercel.app](https://question-paper-analysis-dm.vercel.app)
+- **GitHub Repository:** [https://github.com/tanishq4220/question-paper-analysis-dm](https://github.com/tanishq4220/question-paper-analysis-dm)
+- **Live Cloudflare Mirror:** [https://golden-nice-larger-visitors.trycloudflare.com](https://golden-nice-larger-visitors.trycloudflare.com)
+
 
 ---
 
